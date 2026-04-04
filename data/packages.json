@@ -1,0 +1,698 @@
+[
+  {
+    "id": "PKG-001",
+    "name": "旅游与轻健康体验",
+    "nameEn": "Travel & Light Health Experience",
+    "category": "travel",
+    "basePriceUSD": 643,
+    "description": "适合希望把旅行、休息、轻量健康体验结合在一起的客户。",
+    "descriptionEn": "For clients combining travel, rest, and light wellness experiences.",
+    "services": [
+      {
+        "serviceId": "TRANS-001",
+        "quantity": 1
+      },
+      {
+        "serviceId": "ACCOM-001",
+        "quantity": 1
+      },
+      {
+        "serviceId": "LIFE-001",
+        "quantity": 1
+      },
+      {
+        "serviceId": "LIFE-002",
+        "quantity": 2
+      },
+      {
+        "serviceId": "TRANS-101",
+        "quantity": 3
+      },
+      {
+        "serviceId": "LIFE-003",
+        "quantity": 1
+      },
+      {
+        "serviceId": "EMER-001",
+        "quantity": 1
+      },
+      {
+        "serviceId": "PLAN-001",
+        "quantity": 1
+      },
+      {
+        "serviceId": "PLAN-002",
+        "quantity": 1
+      },
+      {
+        "serviceId": "PLAN-003",
+        "quantity": 1
+      }
+    ],
+    "supportLevels": {
+      "basic": {
+        "additionalServices": [],
+        "additionalPriceUSD": 0
+      },
+      "full": {
+        "additionalServices": [
+          {
+            "serviceId": "PLAN-004",
+            "quantity": 1
+          },
+          {
+            "serviceId": "PLAN-005",
+            "quantity": 1
+          },
+          {
+            "serviceId": "PLAN-006",
+            "quantity": 1
+          }
+        ],
+        "additionalPriceUSD": 458
+      },
+      "premium": {
+        "additionalServices": [
+          {
+            "serviceId": "PLAN-004",
+            "quantity": 1
+          },
+          {
+            "serviceId": "PLAN-005",
+            "quantity": 1
+          },
+          {
+            "serviceId": "PLAN-006",
+            "quantity": 1
+          },
+          {
+            "serviceId": "PREM-001",
+            "quantity": 1
+          },
+          {
+            "serviceId": "PREM-002",
+            "quantity": 1
+          },
+          {
+            "serviceId": "PREM-003",
+            "quantity": 1
+          }
+        ],
+        "additionalPriceUSD": 931
+      }
+    },
+    "active": true
+  },
+  {
+    "id": "PKG-002",
+    "name": "体检与健康评估",
+    "nameEn": "Check-up & Health Assessment",
+    "category": "checkup",
+    "basePriceUSD": 612,
+    "description": "适合希望完成系统体检、健康评估或专项筛查的客户。",
+    "descriptionEn": "For clients seeking check-ups, health assessments, or focused screening.",
+    "services": [
+      {
+        "serviceId": "MED-001",
+        "quantity": 1
+      },
+      {
+        "serviceId": "MED-002",
+        "quantity": 1
+      },
+      {
+        "serviceId": "MED-003",
+        "quantity": 1
+      },
+      {
+        "serviceId": "MED-012",
+        "quantity": 1
+      },
+      {
+        "serviceId": "MED-003",
+        "quantity": 1
+      },
+      {
+        "serviceId": "WELL-006",
+        "quantity": 2
+      },
+      {
+        "serviceId": "WELL-007",
+        "quantity": 1
+      },
+      {
+        "serviceId": "PLAN-001",
+        "quantity": 1
+      },
+      {
+        "serviceId": "PLAN-002",
+        "quantity": 1
+      },
+      {
+        "serviceId": "PLAN-003",
+        "quantity": 1
+      }
+    ],
+    "supportLevels": {
+      "basic": {
+        "additionalServices": [],
+        "additionalPriceUSD": 0
+      },
+      "full": {
+        "additionalServices": [
+          {
+            "serviceId": "PLAN-004",
+            "quantity": 1
+          },
+          {
+            "serviceId": "PLAN-005",
+            "quantity": 1
+          },
+          {
+            "serviceId": "PLAN-006",
+            "quantity": 1
+          }
+        ],
+        "additionalPriceUSD": 458
+      },
+      "premium": {
+        "additionalServices": [
+          {
+            "serviceId": "PLAN-004",
+            "quantity": 1
+          },
+          {
+            "serviceId": "PLAN-005",
+            "quantity": 1
+          },
+          {
+            "serviceId": "PLAN-006",
+            "quantity": 1
+          },
+          {
+            "serviceId": "PREM-001",
+            "quantity": 1
+          },
+          {
+            "serviceId": "PREM-002",
+            "quantity": 1
+          },
+          {
+            "serviceId": "PREM-003",
+            "quantity": 1
+          }
+        ],
+        "additionalPriceUSD": 931
+      }
+    },
+    "active": true
+  },
+  {
+    "id": "PKG-003",
+    "name": "康养与恢复驻留",
+    "nameEn": "Wellness & Recovery Residency",
+    "category": "wellness",
+    "basePriceUSD": 876,
+    "description": "适合把恢复、休养、生活节奏调整作为核心目标的客户。",
+    "descriptionEn": "For clients focused on recovery, restoration, and a better daily rhythm.",
+    "services": [
+      {
+        "serviceId": "ACCOM-002",
+        "quantity": 1
+      },
+      {
+        "serviceId": "WELL-001",
+        "quantity": 5
+      },
+      {
+        "serviceId": "WELL-002",
+        "quantity": 3
+      },
+      {
+        "serviceId": "WELL-003",
+        "quantity": 1
+      },
+      {
+        "serviceId": "WELL-004",
+        "quantity": 1
+      },
+      {
+        "serviceId": "WELL-005",
+        "quantity": 2
+      },
+      {
+        "serviceId": "MED-016",
+        "quantity": 1
+      },
+      {
+        "serviceId": "LIFE-004",
+        "quantity": 1
+      }
+    ],
+    "supportLevels": {
+      "basic": {
+        "additionalServices": [],
+        "additionalPriceUSD": 0
+      },
+      "full": {
+        "additionalServices": [
+          {
+            "serviceId": "PLAN-004",
+            "quantity": 1
+          },
+          {
+            "serviceId": "PLAN-005",
+            "quantity": 1
+          },
+          {
+            "serviceId": "PLAN-006",
+            "quantity": 1
+          }
+        ],
+        "additionalPriceUSD": 458
+      },
+      "premium": {
+        "additionalServices": [
+          {
+            "serviceId": "PLAN-004",
+            "quantity": 1
+          },
+          {
+            "serviceId": "PLAN-005",
+            "quantity": 1
+          },
+          {
+            "serviceId": "PLAN-006",
+            "quantity": 1
+          },
+          {
+            "serviceId": "PREM-001",
+            "quantity": 1
+          },
+          {
+            "serviceId": "PREM-002",
+            "quantity": 1
+          },
+          {
+            "serviceId": "PREM-003",
+            "quantity": 1
+          }
+        ],
+        "additionalPriceUSD": 931
+      }
+    },
+    "active": true
+  },
+  {
+    "id": "PKG-004",
+    "name": "治疗与复查安排",
+    "nameEn": "Treatment & Follow-up Arrangement",
+    "category": "treatment",
+    "basePriceUSD": 847,
+    "description": "适合已经有明确诊疗方向，需要更顺畅衔接治疗与复查安排的客户。",
+    "descriptionEn": "For clients with a clear medical direction who need smoother treatment and follow-up coordination.",
+    "services": [
+      {
+        "serviceId": "MED-004",
+        "quantity": 2
+      },
+      {
+        "serviceId": "MED-008",
+        "quantity": 1
+      },
+      {
+        "serviceId": "MED-009",
+        "quantity": 1
+      },
+      {
+        "serviceId": "MED-010",
+        "quantity": 1
+      },
+      {
+        "serviceId": "TRANS-103",
+        "quantity": 10
+      },
+      {
+        "serviceId": "MED-016",
+        "quantity": 1
+      },
+      {
+        "serviceId": "MED-017",
+        "quantity": 1
+      },
+      {
+        "serviceId": "MED-013",
+        "quantity": 1
+      }
+    ],
+    "supportLevels": {
+      "basic": {
+        "additionalServices": [],
+        "additionalPriceUSD": 0
+      },
+      "full": {
+        "additionalServices": [
+          {
+            "serviceId": "PLAN-004",
+            "quantity": 1
+          },
+          {
+            "serviceId": "PLAN-005",
+            "quantity": 1
+          },
+          {
+            "serviceId": "PLAN-006",
+            "quantity": 1
+          }
+        ],
+        "additionalPriceUSD": 458
+      },
+      "premium": {
+        "additionalServices": [
+          {
+            "serviceId": "PLAN-004",
+            "quantity": 1
+          },
+          {
+            "serviceId": "PLAN-005",
+            "quantity": 1
+          },
+          {
+            "serviceId": "PLAN-006",
+            "quantity": 1
+          },
+          {
+            "serviceId": "PREM-001",
+            "quantity": 1
+          },
+          {
+            "serviceId": "PREM-002",
+            "quantity": 1
+          },
+          {
+            "serviceId": "PREM-003",
+            "quantity": 1
+          }
+        ],
+        "additionalPriceUSD": 931
+      }
+    },
+    "active": true
+  },
+  {
+    "id": "PKG-005",
+    "name": "手术安排",
+    "nameEn": "Surgery Arrangement",
+    "category": "surgery",
+    "basePriceUSD": 1069,
+    "description": "适合需要手术前后多环节衔接、恢复安排与较高确定性的客户。",
+    "descriptionEn": "For clients who need surgery coordination, pre-op planning, and post-op recovery linkage.",
+    "services": [
+      {
+        "serviceId": "MED-005",
+        "quantity": 1
+      },
+      {
+        "serviceId": "MED-006",
+        "quantity": 1
+      },
+      {
+        "serviceId": "MED-007",
+        "quantity": 1
+      },
+      {
+        "serviceId": "MED-011",
+        "quantity": 1
+      },
+      {
+        "serviceId": "ACCOM-004",
+        "quantity": 1
+      },
+      {
+        "serviceId": "EMER-002",
+        "quantity": 1
+      },
+      {
+        "serviceId": "MED-012",
+        "quantity": 1
+      },
+      {
+        "serviceId": "CARE-003",
+        "quantity": 1
+      }
+    ],
+    "supportLevels": {
+      "basic": {
+        "additionalServices": [],
+        "additionalPriceUSD": 0
+      },
+      "full": {
+        "additionalServices": [
+          {
+            "serviceId": "PLAN-004",
+            "quantity": 1
+          },
+          {
+            "serviceId": "PLAN-005",
+            "quantity": 1
+          },
+          {
+            "serviceId": "PLAN-006",
+            "quantity": 1
+          }
+        ],
+        "additionalPriceUSD": 458
+      },
+      "premium": {
+        "additionalServices": [
+          {
+            "serviceId": "PLAN-004",
+            "quantity": 1
+          },
+          {
+            "serviceId": "PLAN-005",
+            "quantity": 1
+          },
+          {
+            "serviceId": "PLAN-006",
+            "quantity": 1
+          },
+          {
+            "serviceId": "PREM-001",
+            "quantity": 1
+          },
+          {
+            "serviceId": "PREM-002",
+            "quantity": 1
+          },
+          {
+            "serviceId": "PREM-003",
+            "quantity": 1
+          }
+        ],
+        "additionalPriceUSD": 931
+      }
+    },
+    "active": true
+  },
+  {
+    "id": "PKG-006",
+    "name": "家庭陪伴与长者支持",
+    "nameEn": "Family & Elder Support",
+    "category": "family",
+    "basePriceUSD": 4944,
+    "description": "适合为家人、长者、陪伴需求或家庭式停留做更细致安排的客户。",
+    "descriptionEn": "For clients arranging a more thoughtful stay for family members or elders.",
+    "services": [
+      {
+        "serviceId": "ACCOM-002",
+        "quantity": 1
+      },
+      {
+        "serviceId": "CARE-001",
+        "quantity": 30
+      },
+      {
+        "serviceId": "CARE-002",
+        "quantity": 30
+      },
+      {
+        "serviceId": "LIFE-005",
+        "quantity": 4
+      },
+      {
+        "serviceId": "MED-016",
+        "quantity": 1
+      },
+      {
+        "serviceId": "TRANS-105",
+        "quantity": 1
+      },
+      {
+        "serviceId": "LIFE-005",
+        "quantity": 1
+      },
+      {
+        "serviceId": "EMER-003",
+        "quantity": 1
+      }
+    ],
+    "supportLevels": {
+      "basic": {
+        "additionalServices": [],
+        "additionalPriceUSD": 0
+      },
+      "full": {
+        "additionalServices": [
+          {
+            "serviceId": "PLAN-004",
+            "quantity": 1
+          },
+          {
+            "serviceId": "PLAN-005",
+            "quantity": 1
+          },
+          {
+            "serviceId": "PLAN-006",
+            "quantity": 1
+          }
+        ],
+        "additionalPriceUSD": 458
+      },
+      "premium": {
+        "additionalServices": [
+          {
+            "serviceId": "PLAN-004",
+            "quantity": 1
+          },
+          {
+            "serviceId": "PLAN-005",
+            "quantity": 1
+          },
+          {
+            "serviceId": "PLAN-006",
+            "quantity": 1
+          },
+          {
+            "serviceId": "PREM-001",
+            "quantity": 1
+          },
+          {
+            "serviceId": "PREM-002",
+            "quantity": 1
+          },
+          {
+            "serviceId": "PREM-003",
+            "quantity": 1
+          }
+        ],
+        "additionalPriceUSD": 931
+      }
+    },
+    "active": true
+  },
+  {
+    "id": "PKG-007",
+    "name": "私密高端健康安排",
+    "nameEn": "Private Premium Health Arrangement",
+    "category": "premium",
+    "basePriceUSD": 3889,
+    "description": "适合对私密性、效率、接待标准和服务连续性要求更高的客户。",
+    "descriptionEn": "For clients seeking more privacy, efficiency, hospitality quality, and continuity.",
+    "services": [
+      {
+        "serviceId": "PREM-001",
+        "quantity": 1
+      },
+      {
+        "serviceId": "TRANS-003",
+        "quantity": 2
+      },
+      {
+        "serviceId": "ACCOM-003",
+        "quantity": 1
+      },
+      {
+        "serviceId": "TRANS-002",
+        "quantity": 7
+      },
+      {
+        "serviceId": "MED-014",
+        "quantity": 1
+      },
+      {
+        "serviceId": "PREM-002",
+        "quantity": 1
+      },
+      {
+        "serviceId": "PREM-003",
+        "quantity": 1
+      },
+      {
+        "serviceId": "TRANS-104",
+        "quantity": 1
+      },
+      {
+        "serviceId": "MED-015",
+        "quantity": 1
+      },
+      {
+        "serviceId": "PREM-004",
+        "quantity": 1
+      }
+    ],
+    "supportLevels": {
+      "basic": {
+        "additionalServices": [],
+        "additionalPriceUSD": 0
+      },
+      "full": {
+        "additionalServices": [
+          {
+            "serviceId": "PLAN-004",
+            "quantity": 1
+          },
+          {
+            "serviceId": "PLAN-005",
+            "quantity": 1
+          },
+          {
+            "serviceId": "PLAN-006",
+            "quantity": 1
+          }
+        ],
+        "additionalPriceUSD": 458
+      },
+      "premium": {
+        "additionalServices": [
+          {
+            "serviceId": "PLAN-004",
+            "quantity": 1
+          },
+          {
+            "serviceId": "PLAN-005",
+            "quantity": 1
+          },
+          {
+            "serviceId": "PLAN-006",
+            "quantity": 1
+          },
+          {
+            "serviceId": "PREM-001",
+            "quantity": 1
+          },
+          {
+            "serviceId": "PREM-002",
+            "quantity": 1
+          },
+          {
+            "serviceId": "PREM-003",
+            "quantity": 1
+          }
+        ],
+        "additionalPriceUSD": 931
+      }
+    },
+    "active": true
+  }
+]

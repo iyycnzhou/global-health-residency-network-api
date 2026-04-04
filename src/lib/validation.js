@@ -1,0 +1,29 @@
+// Validation helpers
+function validateEmail(email) {
+  const re = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
+  return re.test(email)
+}
+
+function validatePhone(phone) {
+  if (!phone) return true // Optional
+  // Chinese phone or international format
+  const re = /^(\+?86)?1[3-9]\d{9}$|^(\+\d{1,3})?\d{6,14}$/
+  return re.test(phone.replace(/\s/g, ''))
+}
+
+function sanitizeInput(str) {
+  if (!str) return ''
+  return str.trim().substring(0, 1000)
+}
+
+function validatePassword(password) {
+  // At least 6 characters
+  return password && password.length >= 6
+}
+
+module.exports = {
+  validateEmail,
+  validatePhone,
+  sanitizeInput,
+  validatePassword
+}

@@ -1,0 +1,169 @@
+/**
+ * Database Schema Reference (PostgreSQL + Prisma)
+ * 
+ * STATUS: REFERENCE ONLY - Not currently used
+ * 
+ * Current Implementation:
+ * - Development: JSON file database (src/lib/db.js)
+ * - Data file: prisma/data.json
+ * 
+ * Production Migration Path:
+ * 1. Install Prisma: npm install prisma @prisma/client
+ * 2. Set DATABASE_URL in .env
+ * 3. Run: npx prisma migrate dev
+ * 4. Replace src/lib/db.js with Prisma client calls
+ * 
+ * Field naming: camelCase throughout (consistent with API layer)
+ */
+
+// This file serves as schema documentation for future PostgreSQL migration.
+// The actual database operations are in src/lib/db.js using JSON file storage.
+
+/*
+Example Prisma schema for production:
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id           String   @id @default(uuid())
+  email        String   @unique
+  phone        String?
+  passwordHash String
+  name         String
+  role         Role     @default(CLIENT)
+  language     Language @default(ZH)
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+  lastLoginAt  DateTime?
+  
+  consultations Consultation[]
+  memberships   Membership[]
+  
+  @@map("users")
+}
+
+model Consultation {
+  id               String   @id @default(uuid())
+  name             String
+  email            String
+  phone            String?
+  country          String?
+  region           String?
+  identityType     IdentityType?
+  preferredContact ContactMethod @default(EMAIL)
+  serviceType      ServiceType?
+  budget           BudgetRange?
+  duration         DurationRange?
+  configuratorData Json?
+  consentGiven     Boolean  @default(false)
+  consentTimestamp DateTime?
+  message          String?
+  status           ConsultationStatus @default(PENDING)
+  notes            String?
+  assignedTo       String?
+  userId           String?
+  createdAt        DateTime @default(now())
+  updatedAt        DateTime @updatedAt
+  repliedAt        DateTime?
+  
+  user User? @relation(fields: [userId], references: [id])
+  
+  @@index([status])
+  @@index([createdAt])
+  @@map("consultations")
+}
+
+model Membership {
+  id         String   @id @default(uuid())
+  userId     String
+  tier       MembershipTier
+  status     MembershipStatus @default(APPLIED)
+  notes      String?
+  startDate  DateTime?
+  endDate    DateTime?
+  adminNotes String?
+  createdAt  DateTime @default(now())
+  updatedAt  DateTime @updatedAt
+  approvedAt DateTime?
+  
+  user User @relation(fields: [userId], references: [id])
+  
+  @@index([userId])
+  @@index([status])
+  @@map("memberships")
+}
+
+enum Role {
+  CLIENT
+  ADMIN
+  STAFF
+}
+
+enum Language {
+  ZH
+  EN
+}
+
+enum ServiceType {
+  RESIDENCY
+  MEDICAL
+  FAMILY
+  RECOVERY
+  OTHER
+}
+
+enum IdentityType {
+  INDIVIDUAL
+  FAMILY
+  CORPORATE
+}
+
+enum ContactMethod {
+  EMAIL
+  PHONE
+  WECHAT
+}
+
+enum BudgetRange {
+  LOW
+  MEDIUM
+  HIGH
+  CUSTOM
+}
+
+enum DurationRange {
+  SHORT
+  MEDIUM
+  LONG
+  CUSTOM
+}
+
+enum ConsultationStatus {
+  PENDING
+  REVIEWING
+  REPLIED
+  CLOSED
+}
+
+enum MembershipTier {
+  BASIC
+  FAMILY
+  CUSTOM
+}
+
+enum MembershipStatus {
+  APPLIED
+  REVIEWING
+  APPROVED
+  ACTIVE
+  EXPIRED
+  CANCELLED
+}
+*/
