@@ -13,12 +13,19 @@ function validatePhone(phone) {
 
 function sanitizeInput(str) {
   if (!str) return ''
-  return str.trim().substring(0, 1000)
+  // 移除危险字符，防止 XSS
+  return str.trim()
+    .replace(/[<>]/g, '')
+    .substring(0, 1000)
 }
 
 function validatePassword(password) {
-  // At least 6 characters
-  return password && password.length >= 6
+  // 密码复杂度要求：至少 8 位，包含大小写和数字
+  if (!password || password.length < 8) return false
+  const hasUpper = /[A-Z]/.test(password)
+  const hasLower = /[a-z]/.test(password)
+  const hasNumber = /[0-9]/.test(password)
+  return hasUpper && hasLower && hasNumber
 }
 
 module.exports = {

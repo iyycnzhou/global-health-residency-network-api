@@ -1,7 +1,12 @@
 // JWT Authentication Middleware
 const jwt = require('jsonwebtoken')
 
-const JWT_SECRET = process.env.JWT_SECRET || 'dev-secret'
+// 强制要求生产环境配置 JWT_SECRET
+const JWT_SECRET = process.env.JWT_SECRET
+if (!JWT_SECRET && process.env.NODE_ENV === 'production') {
+  throw new Error('JWT_SECRET must be set in production environment')
+}
+const secret = JWT_SECRET || 'dev-secret-for-testing-only-not-for-production'
 const JWT_EXPIRES_IN = process.env.JWT_EXPIRES_IN || '7d'
 
 function generateToken(user) {
@@ -12,14 +17,14 @@ function generateToken(user) {
       role: user.role,
       name: user.name
     },
-    JWT_SECRET,
+    secret,
     { expiresIn: JWT_EXPIRES_IN }
   )
 }
 
 function verifyToken(token) {
   try {
-    return jwt.verify(token, JWT_SECRET)
+    return jwt.verify(token, secret)
   } catch (err) {
     return null
   }
