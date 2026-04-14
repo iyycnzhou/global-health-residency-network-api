@@ -1,0 +1,995 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>API 接口测试台 - Health Residency</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: #0f172a;
+      min-height: 100vh;
+      padding: 20px;
+    }
+
+    .container {
+      max-width: 1600px;
+      margin: 0 auto;
+    }
+
+    .header {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      padding: 24px 32px;
+      border-radius: 16px;
+      margin-bottom: 24px;
+      box-shadow: 0 10px 40px rgba(102, 126, 234, 0.3);
+    }
+
+    .header h1 {
+      color: white;
+      font-size: 28px;
+      margin-bottom: 8px;
+    }
+
+    .header p {
+      color: rgba(255,255,255,0.8);
+      font-size: 14px;
+    }
+
+    .base-url {
+      display: inline-block;
+      background: rgba(255,255,255,0.2);
+      padding: 8px 16px;
+      border-radius: 8px;
+      font-family: monospace;
+      font-size: 13px;
+      color: white;
+      margin-top: 12px;
+    }
+
+    .stats-bar {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+
+    .stat-card {
+      background: #1e293b;
+      padding: 16px;
+      border-radius: 12px;
+      text-align: center;
+    }
+
+    .stat-value {
+      font-size: 28px;
+      font-weight: 700;
+      color: #667eea;
+    }
+
+    .stat-label {
+      font-size: 12px;
+      color: #94a3b8;
+      margin-top: 4px;
+    }
+
+    .section-title {
+      color: #e2e8f0;
+      font-size: 18px;
+      margin: 24px 0 16px;
+      padding-left: 12px;
+      border-left: 4px solid #667eea;
+    }
+
+    .api-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(500px, 1fr));
+      gap: 16px;
+    }
+
+    .api-card {
+      background: #1e293b;
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid #334155;
+      transition: all 0.2s;
+    }
+
+    .api-card:hover {
+      border-color: #667eea;
+      transform: translateY(-2px);
+      box-shadow: 0 8px 24px rgba(102, 126, 234, 0.2);
+    }
+
+    .api-card-header {
+      padding: 16px;
+      background: #0f172a;
+      border-bottom: 1px solid #334155;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .method-badge {
+      padding: 4px 10px;
+      border-radius: 6px;
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+    }
+
+    .method-get { background: #10b981; color: white; }
+    .method-post { background: #3b82f6; color: white; }
+    .method-put { background: #f59e0b; color: white; }
+    .method-delete { background: #ef4444; color: white; }
+
+    .api-path {
+      font-family: monospace;
+      font-size: 13px;
+      color: #94a3b8;
+      flex: 1;
+    }
+
+    .api-card-body {
+      padding: 16px;
+    }
+
+    .api-description {
+      font-size: 13px;
+      color: #94a3b8;
+      margin-bottom: 12px;
+    }
+
+    .params-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .param-input {
+      background: #0f172a;
+      border: 1px solid #334155;
+      border-radius: 6px;
+      padding: 8px 10px;
+      font-size: 12px;
+      color: #e2e8f0;
+      font-family: monospace;
+    }
+
+    .param-input:focus {
+      outline: none;
+      border-color: #667eea;
+    }
+
+    .param-input::placeholder {
+      color: #475569;
+    }
+
+    .full-width {
+      grid-column: 1 / -1;
+    }
+
+    .textarea-input {
+      width: 100%;
+      min-height: 80px;
+      resize: vertical;
+      font-family: 'Courier New', monospace;
+      font-size: 12px;
+    }
+
+    .test-btn {
+      width: 100%;
+      padding: 10px 16px;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .test-btn:hover {
+      opacity: 0.9;
+      transform: translateY(-1px);
+    }
+
+    .test-btn:active {
+      transform: translateY(0);
+    }
+
+    .response-area {
+      margin-top: 12px;
+      padding: 12px;
+      background: #0f172a;
+      border-radius: 8px;
+      display: none;
+    }
+
+    .response-area.show {
+      display: block;
+    }
+
+    .response-meta {
+      display: flex;
+      gap: 16px;
+      margin-bottom: 8px;
+      font-size: 12px;
+    }
+
+    .response-status {
+      padding: 2px 8px;
+      border-radius: 4px;
+      font-weight: 600;
+    }
+
+    .status-success { background: #10b981; color: white; }
+    .status-error { background: #ef4444; color: white; }
+
+    .response-time { color: #94a3b8; }
+
+    .response-body {
+      background: #1e1e1e;
+      color: #d4d4d4;
+      padding: 12px;
+      border-radius: 6px;
+      font-family: 'Courier New', monospace;
+      font-size: 12px;
+      overflow-x: auto;
+      white-space: pre-wrap;
+      word-wrap: break-word;
+      max-height: 300px;
+      overflow-y: auto;
+    }
+
+    .loading {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      color: #667eea;
+    }
+
+    .spinner {
+      width: 16px;
+      height: 16px;
+      border: 2px solid #334155;
+      border-top-color: #667eea;
+      border-radius: 50%;
+      animation: spin 1s linear infinite;
+    }
+
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+
+    .auth-notice {
+      background: #fef3c7;
+      border: 1px solid #f59e0b;
+      color: #92400e;
+      padding: 12px 16px;
+      border-radius: 8px;
+      font-size: 13px;
+      margin-bottom: 16px;
+    }
+
+    .auth-input {
+      display: flex;
+      gap: 12px;
+      align-items: center;
+      margin-top: 12px;
+    }
+
+    .auth-input input {
+      flex: 1;
+      background: #0f172a;
+      border: 1px solid #334155;
+      border-radius: 6px;
+      padding: 8px 12px;
+      font-size: 12px;
+      color: #e2e8f0;
+      font-family: monospace;
+    }
+
+    .token-badge {
+      background: #10b981;
+      color: white;
+      padding: 4px 10px;
+      border-radius: 6px;
+      font-size: 11px;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>🔧 API 接口测试台</h1>
+      <p>Health Residency Network - 完整接口测试与稳定性验证</p>
+      <div class="base-url">Base URL: http://localhost:3000</div>
+    </div>
+
+    <div class="stats-bar">
+      <div class="stat-card">
+        <div class="stat-value" id="totalTests">0</div>
+        <div class="stat-label">总测试次数</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-value" id="passCount">0</div>
+        <div class="stat-label">通过</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-value" id="failCount">0</div>
+        <div class="stat-label">失败</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-value" id="avgTime">0</div>
+        <div class="stat-label">平均响应 (ms)</div>
+      </div>
+    </div>
+
+    <div class="auth-notice">
+      <strong>🔐 认证提示：</strong> 标记为 [需要认证] 的接口需要先登录获取 Token。
+      <div class="auth-input">
+        <span>当前 Token:</span>
+        <input type="text" id="authToken" placeholder="登录后自动填充，或手动粘贴">
+        <span class="token-badge" id="tokenStatus">未认证</span>
+      </div>
+    </div>
+
+    <!-- 会员计划接口 -->
+    <div class="section-title">📋 会员计划接口 (Membership Plans)</div>
+    <div class="api-grid">
+      
+      <!-- GET /api/membership-plans -->
+      <div class="api-card" data-api="plans-all">
+        <div class="api-card-header">
+          <span class="method-badge method-get">GET</span>
+          <span class="api-path">/api/membership-plans</span>
+        </div>
+        <div class="api-card-body">
+          <div class="api-description">获取所有会员计划（公开接口）</div>
+          <button class="test-btn" onclick="testApi('plans-all')">▶️ 测试</button>
+          <div class="response-area" id="response-plans-all"></div>
+        </div>
+      </div>
+
+      <!-- GET /api/membership-plans/:code -->
+      <div class="api-card" data-api="plans-code">
+        <div class="api-card-header">
+          <span class="method-badge method-get">GET</span>
+          <span class="api-path">/api/membership-plans/:code</span>
+        </div>
+        <div class="api-card-body">
+          <div class="api-description">根据代码获取单个计划</div>
+          <div class="params-grid">
+            <input type="text" class="param-input" id="plans-code-code" placeholder="Plan Code (BASIC)" value="BASIC">
+          </div>
+          <button class="test-btn" onclick="testApi('plans-code')">▶️ 测试</button>
+          <div class="response-area" id="response-plans-code"></div>
+        </div>
+      </div>
+
+      <!-- GET /api/membership-plans/admin/list -->
+      <div class="api-card" data-api="plans-admin-list">
+        <div class="api-card-header">
+          <span class="method-badge method-get">GET</span>
+          <span class="api-path">/api/membership-plans/admin/list</span>
+        </div>
+        <div class="api-card-body">
+          <div class="api-description">获取所有计划（含未激活，需认证）</div>
+          <button class="test-btn" onclick="testApi('plans-admin-list')">▶️ 测试</button>
+          <div class="response-area" id="response-plans-admin-list"></div>
+        </div>
+      </div>
+
+      <!-- POST /api/membership-plans/admin/create -->
+      <div class="api-card" data-api="plans-create">
+        <div class="api-card-header">
+          <span class="method-badge method-post">POST</span>
+          <span class="api-path">/api/membership-plans/admin/create</span>
+        </div>
+        <div class="api-card-body">
+          <div class="api-description">创建新会员计划（需管理员）</div>
+          <div class="params-grid">
+            <input type="text" class="param-input" id="plans-create-code" placeholder="Code (TEST)">
+            <input type="text" class="param-input" id="plans-create-name" placeholder="名称">
+            <input type="number" class="param-input" id="plans-create-price" placeholder="价格">
+            <input type="text" class="param-input" id="plans-create-currency" placeholder="Currency (USD)" value="USD">
+            <input type="text" class="param-input" id="plans-create-period" placeholder="Period (MONTHLY)">
+            <textarea class="param-input textarea-input full-width" id="plans-create-services" placeholder='Services JSON: {"beds":1,"roomType":"STANDARD"}'></textarea>
+          </div>
+          <button class="test-btn" onclick="testApi('plans-create')">▶️ 测试</button>
+          <div class="response-area" id="response-plans-create"></div>
+        </div>
+      </div>
+
+      <!-- PUT /api/membership-plans/admin/:id -->
+      <div class="api-card" data-api="plans-update">
+        <div class="api-card-header">
+          <span class="method-badge method-put">PUT</span>
+          <span class="api-path">/api/membership-plans/admin/:id</span>
+        </div>
+        <div class="api-card-body">
+          <div class="api-description">更新会员计划（需管理员）</div>
+          <div class="params-grid">
+            <input type="text" class="param-input" id="plans-update-id" placeholder="Plan ID">
+            <input type="text" class="param-input" id="plans-update-name" placeholder="新名称">
+            <input type="number" class="param-input" id="plans-update-price" placeholder="新价格">
+          </div>
+          <button class="test-btn" onclick="testApi('plans-update')">▶️ 测试</button>
+          <div class="response-area" id="response-plans-update"></div>
+        </div>
+      </div>
+
+      <!-- DELETE /api/membership-plans/admin/:id -->
+      <div class="api-card" data-api="plans-delete">
+        <div class="api-card-header">
+          <span class="method-badge method-delete">DELETE</span>
+          <span class="api-path">/api/membership-plans/admin/:id</span>
+        </div>
+        <div class="api-card-body">
+          <div class="api-description">删除会员计划（需管理员）</div>
+          <div class="params-grid">
+            <input type="text" class="param-input" id="plans-delete-id" placeholder="Plan ID">
+          </div>
+          <button class="test-btn" onclick="testApi('plans-delete')">▶️ 测试</button>
+          <div class="response-area" id="response-plans-delete"></div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- 认证接口 -->
+    <div class="section-title">🔐 认证接口 (Authentication)</div>
+    <div class="api-grid">
+
+      <!-- POST /api/auth/send-register-code -->
+      <div class="api-card" data-api="auth-send-code">
+        <div class="api-card-header">
+          <span class="method-badge method-post">POST</span>
+          <span class="api-path">/api/auth/send-register-code</span>
+        </div>
+        <div class="api-card-body">
+          <div class="api-description">发送注册验证码</div>
+          <div class="params-grid">
+            <input type="email" class="param-input" id="auth-send-code-email" placeholder="邮箱" value="test@example.com">
+            <input type="text" class="param-input" id="auth-send-code-lang" placeholder="Language" value="ZH">
+          </div>
+          <button class="test-btn" onclick="testApi('auth-send-code')">▶️ 测试</button>
+          <div class="response-area" id="response-auth-send-code"></div>
+        </div>
+      </div>
+
+      <!-- POST /api/auth/verify-email-code -->
+      <div class="api-card" data-api="auth-verify-code">
+        <div class="api-card-header">
+          <span class="method-badge method-post">POST</span>
+          <span class="api-path">/api/auth/verify-email-code</span>
+        </div>
+        <div class="api-card-body">
+          <div class="api-description">验证邮箱验证码</div>
+          <div class="params-grid">
+            <input type="email" class="param-input" id="auth-verify-code-email" placeholder="邮箱" value="test@example.com">
+            <input type="text" class="param-input" id="auth-verify-code" placeholder="验证码" value="123456">
+          </div>
+          <button class="test-btn" onclick="testApi('auth-verify-code')">▶️ 测试</button>
+          <div class="response-area" id="response-auth-verify-code"></div>
+        </div>
+      </div>
+
+      <!-- POST /api/auth/complete-registration -->
+      <div class="api-card" data-api="auth-register">
+        <div class="api-card-header">
+          <span class="method-badge method-post">POST</span>
+          <span class="api-path">/api/auth/complete-registration</span>
+        </div>
+        <div class="api-card-body">
+          <div class="api-description">完成注册（第二步）</div>
+          <div class="params-grid">
+            <input type="text" class="param-input" id="auth-register-tempToken" placeholder="临时 Token">
+            <input type="text" class="param-input" id="auth-register-name" placeholder="姓名" value="测试用户">
+            <input type="password" class="param-input" id="auth-register-password" placeholder="密码" value="Test123456">
+            <input type="password" class="param-input" id="auth-register-confirm" placeholder="确认密码" value="Test123456">
+          </div>
+          <button class="test-btn" onclick="testApi('auth-register')">▶️ 测试</button>
+          <div class="response-area" id="response-auth-register"></div>
+        </div>
+      </div>
+
+      <!-- POST /api/auth/login -->
+      <div class="api-card" data-api="auth-login">
+        <div class="api-card-header">
+          <span class="method-badge method-post">POST</span>
+          <span class="api-path">/api/auth/login</span>
+        </div>
+        <div class="api-card-body">
+          <div class="api-description">用户登录</div>
+          <div class="params-grid">
+            <input type="email" class="param-input" id="auth-login-email" placeholder="邮箱" value="test@example.com">
+            <input type="password" class="param-input" id="auth-login-password" placeholder="密码" value="Test123456">
+          </div>
+          <button class="test-btn" onclick="testApi('auth-login')">▶️ 测试</button>
+          <div class="response-area" id="response-auth-login"></div>
+        </div>
+      </div>
+
+      <!-- GET /api/auth/profile -->
+      <div class="api-card" data-api="auth-profile">
+        <div class="api-card-header">
+          <span class="method-badge method-get">GET</span>
+          <span class="api-path">/api/auth/profile</span>
+        </div>
+        <div class="api-card-body">
+          <div class="api-description">获取当前用户信息 [需要认证]</div>
+          <button class="test-btn" onclick="testApi('auth-profile')">▶️ 测试</button>
+          <div class="response-area" id="response-auth-profile"></div>
+        </div>
+      </div>
+
+      <!-- GET /api/auth/captcha -->
+      <div class="api-card" data-api="auth-captcha">
+        <div class="api-card-header">
+          <span class="method-badge method-get">GET</span>
+          <span class="api-path">/api/auth/captcha</span>
+        </div>
+        <div class="api-card-body">
+          <div class="api-description">获取图形验证码</div>
+          <button class="test-btn" onclick="testApi('auth-captcha')">▶️ 测试</button>
+          <div class="response-area" id="response-auth-captcha"></div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- 用户接口 -->
+    <div class="section-title">👤 用户接口 (Users)</div>
+    <div class="api-grid">
+
+      <!-- GET /api/users -->
+      <div class="api-card" data-api="users-list">
+        <div class="api-card-header">
+          <span class="method-badge method-get">GET</span>
+          <span class="api-path">/api/users</span>
+        </div>
+        <div class="api-card-body">
+          <div class="api-description">获取用户列表 [需要认证]</div>
+          <button class="test-btn" onclick="testApi('users-list')">▶️ 测试</button>
+          <div class="response-area" id="response-users-list"></div>
+        </div>
+      </div>
+
+      <!-- PUT /api/auth/profile -->
+      <div class="api-card" data-api="users-update">
+        <div class="api-card-header">
+          <span class="method-badge method-put">PUT</span>
+          <span class="api-path">/api/auth/profile</span>
+        </div>
+        <div class="api-card-body">
+          <div class="api-description">更新用户信息 [需要认证]</div>
+          <div class="params-grid">
+            <input type="text" class="param-input" id="users-update-name" placeholder="新姓名">
+            <input type="text" class="param-input" id="users-update-phone" placeholder="手机号">
+            <input type="text" class="param-input" id="users-update-lang" placeholder="语言 (ZH/EN)">
+          </div>
+          <button class="test-btn" onclick="testApi('users-update')">▶️ 测试</button>
+          <div class="response-area" id="response-users-update"></div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- 咨询接口 -->
+    <div class="section-title">💬 咨询接口 (Consultations)</div>
+    <div class="api-grid">
+
+      <!-- GET /api/consultations -->
+      <div class="api-card" data-api="consultations-list">
+        <div class="api-card-header">
+          <span class="method-badge method-get">GET</span>
+          <span class="api-path">/api/consultations</span>
+        </div>
+        <div class="api-card-body">
+          <div class="api-description">获取咨询列表 [需要认证]</div>
+          <button class="test-btn" onclick="testApi('consultations-list')">▶️ 测试</button>
+          <div class="response-area" id="response-consultations-list"></div>
+        </div>
+      </div>
+
+      <!-- POST /api/consultations -->
+      <div class="api-card" data-api="consultations-create">
+        <div class="api-card-header">
+          <span class="method-badge method-post">POST</span>
+          <span class="api-path">/api/consultations</span>
+        </div>
+        <div class="api-card-body">
+          <div class="api-description">创建新咨询 [需要认证]</div>
+          <div class="params-grid">
+            <input type="text" class="param-input" id="consultations-create-subject" placeholder="主题">
+            <input type="text" class="param-input" id="consultations-create-type" placeholder="类型">
+            <textarea class="param-input textarea-input full-width" id="consultations-create-content" placeholder="咨询内容"></textarea>
+          </div>
+          <button class="test-btn" onclick="testApi('consultations-create')">▶️ 测试</button>
+          <div class="response-area" id="response-consultations-create"></div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- 其他接口 -->
+    <div class="section-title">📁 其他接口</div>
+    <div class="api-grid">
+
+      <!-- GET /api/partners -->
+      <div class="api-card" data-api="partners">
+        <div class="api-card-header">
+          <span class="method-badge method-get">GET</span>
+          <span class="api-path">/api/partners</span>
+        </div>
+        <div class="api-card-body">
+          <div class="api-description">获取合作伙伴列表</div>
+          <button class="test-btn" onclick="testApi('partners')">▶️ 测试</button>
+          <div class="response-area" id="response-partners"></div>
+        </div>
+      </div>
+
+      <!-- GET /api/assessments -->
+      <div class="api-card" data-api="assessments">
+        <div class="api-card-header">
+          <span class="method-badge method-get">GET</span>
+          <span class="api-path">/api/assessments</span>
+        </div>
+        <div class="api-card-body">
+          <div class="api-description">获取健康评估列表 [需要认证]</div>
+          <button class="test-btn" onclick="testApi('assessments')">▶️ 测试</button>
+          <div class="response-area" id="response-assessments"></div>
+        </div>
+      </div>
+
+      <!-- GET /api/services -->
+      <div class="api-card" data-api="services">
+        <div class="api-card-header">
+          <span class="method-badge method-get">GET</span>
+          <span class="api-path">/api/services</span>
+        </div>
+        <div class="api-card-body">
+          <div class="api-description">获取服务列表</div>
+          <button class="test-btn" onclick="testApi('services')">▶️ 测试</button>
+          <div class="response-area" id="response-services"></div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- 稳定性测试 -->
+    <div class="section-title">⚡ 稳定性批量测试</div>
+    <div class="api-card" style="margin-bottom: 24px;">
+      <div class="api-card-body">
+        <div class="api-description">连续多次请求测试接口稳定性，检测响应时间波动和错误率</div>
+        <div class="params-grid" style="margin-bottom: 12px;">
+          <select class="param-input" id="stability-api" style="padding: 8px;">
+            <option value="plans-all">GET /api/membership-plans</option>
+            <option value="plans-code">GET /api/membership-plans/BASIC</option>
+            <option value="auth-captcha">GET /api/auth/captcha</option>
+            <option value="partners">GET /api/partners</option>
+          </select>
+          <input type="number" class="param-input" id="stability-count" value="10" min="1" max="100" style="width: 100px;">
+          <span style="color: #94a3b8; font-size: 13px;">次请求</span>
+        </div>
+        <button class="test-btn" onclick="runStabilityTest()" style="max-width: 200px;">🚀 开始稳定性测试</button>
+        <div class="response-area" id="response-stability"></div>
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    const BASE_URL = 'http://localhost:3000';
+    let testStats = { total: 0, pass: 0, fail: 0, totalTime: 0 };
+
+    const apiConfigs = {
+      'plans-all': { method: 'GET', path: '/api/membership-plans' },
+      'plans-code': { 
+        method: 'GET', 
+        path: () => `/api/membership-plans/${document.getElementById('plans-code-code').value || 'BASIC'}`
+      },
+      'plans-admin-list': { method: 'GET', path: '/api/membership-plans/admin/list', auth: true },
+      'plans-create': {
+        method: 'POST',
+        path: '/api/membership-plans/admin/create',
+        auth: true,
+        body: () => ({
+          code: document.getElementById('plans-create-code').value,
+          name: document.getElementById('plans-create-name').value,
+          price: parseFloat(document.getElementById('plans-create-price').value) || 0,
+          currency: document.getElementById('plans-create-currency').value || 'USD',
+          period: document.getElementById('plans-create-period').value,
+          services: parseJSON(document.getElementById('plans-create-services').value)
+        })
+      },
+      'plans-update': {
+        method: 'PUT',
+        path: () => `/api/membership-plans/admin/${document.getElementById('plans-update-id').value}`,
+        auth: true,
+        body: () => ({
+          name: document.getElementById('plans-update-name').value,
+          price: parseFloat(document.getElementById('plans-update-price').value) || undefined
+        })
+      },
+      'plans-delete': {
+        method: 'DELETE',
+        path: () => `/api/membership-plans/admin/${document.getElementById('plans-delete-id').value}`,
+        auth: true
+      },
+      'auth-send-code': {
+        method: 'POST',
+        path: '/api/auth/send-register-code',
+        body: () => ({
+          email: document.getElementById('auth-send-code-email').value,
+          language: document.getElementById('auth-send-code-lang').value
+        })
+      },
+      'auth-verify-code': {
+        method: 'POST',
+        path: '/api/auth/verify-email-code',
+        body: () => ({
+          email: document.getElementById('auth-verify-code-email').value,
+          verificationCode: document.getElementById('auth-verify-code').value
+        })
+      },
+      'auth-register': {
+        method: 'POST',
+        path: '/api/auth/complete-registration',
+        body: () => ({
+          tempToken: document.getElementById('auth-register-tempToken').value,
+          name: document.getElementById('auth-register-name').value,
+          password: document.getElementById('auth-register-password').value,
+          confirmPassword: document.getElementById('auth-register-confirm').value
+        })
+      },
+      'auth-login': {
+        method: 'POST',
+        path: '/api/auth/login',
+        body: () => ({
+          email: document.getElementById('auth-login-email').value,
+          password: document.getElementById('auth-login-password').value
+        })
+      },
+      'auth-profile': { method: 'GET', path: '/api/auth/profile', auth: true },
+      'auth-captcha': { method: 'GET', path: '/api/auth/captcha' },
+      'users-list': { method: 'GET', path: '/api/users', auth: true },
+      'users-update': {
+        method: 'PUT',
+        path: '/api/auth/profile',
+        auth: true,
+        body: () => ({
+          name: document.getElementById('users-update-name').value || undefined,
+          phone: document.getElementById('users-update-phone').value || undefined,
+          language: document.getElementById('users-update-lang').value || undefined
+        })
+      },
+      'consultations-list': { method: 'GET', path: '/api/consultations', auth: true },
+      'consultations-create': {
+        method: 'POST',
+        path: '/api/consultations',
+        auth: true,
+        body: () => ({
+          subject: document.getElementById('consultations-create-subject').value,
+          type: document.getElementById('consultations-create-type').value,
+          content: document.getElementById('consultations-create-content').value
+        })
+      },
+      'partners': { method: 'GET', path: '/api/partners' },
+      'assessments': { method: 'GET', path: '/api/assessments', auth: true },
+      'services': { method: 'GET', path: '/api/services' }
+    };
+
+    function parseJSON(str) {
+      if (!str) return undefined;
+      try { return JSON.parse(str); } catch { return undefined; }
+    }
+
+    function getAuthToken() {
+      return document.getElementById('authToken').value.trim();
+    }
+
+    function setAuthToken(token) {
+      document.getElementById('authToken').value = token;
+      document.getElementById('tokenStatus').textContent = '已认证';
+      document.getElementById('tokenStatus').style.background = '#10b981';
+    }
+
+    function updateStats(responseTime, success) {
+      testStats.total++;
+      testStats.totalTime += responseTime;
+      if (success) testStats.pass++; else testStats.fail++;
+      
+      document.getElementById('totalTests').textContent = testStats.total;
+      document.getElementById('passCount').textContent = testStats.pass;
+      document.getElementById('failCount').textContent = testStats.fail;
+      document.getElementById('avgTime').textContent = Math.round(testStats.totalTime / testStats.total);
+    }
+
+    async function testApi(apiKey) {
+      const config = apiConfigs[apiKey];
+      if (!config) return;
+
+      const responseEl = document.getElementById(`response-${apiKey}`);
+      responseEl.classList.add('show');
+      responseEl.innerHTML = '<div class="loading"><div class="spinner"></div> 发送请求中...</div>';
+
+      const startTime = performance.now();
+      
+      try {
+        const url = BASE_URL + (typeof config.path === 'function' ? config.path() : config.path);
+        const options = {
+          method: config.method,
+          headers: { 'Content-Type': 'application/json' }
+        };
+
+        if (config.auth) {
+          const token = getAuthToken();
+          if (token) {
+            options.headers['Authorization'] = `Bearer ${token}`;
+          } else {
+            responseEl.innerHTML = '<div style="color: #f59e0b;">⚠️ 需要认证 Token，请先登录或手动输入 Token</div>';
+            return;
+          }
+        }
+
+        if (config.body && config.method !== 'GET') {
+          const body = config.body();
+          // 过滤 undefined 值
+          const filteredBody = Object.fromEntries(
+            Object.entries(body).filter(([_, v]) => v !== undefined)
+          );
+          if (Object.keys(filteredBody).length > 0) {
+            options.body = JSON.stringify(filteredBody);
+          }
+        }
+
+        const response = await fetch(url, options);
+        const endTime = performance.now();
+        const responseTime = Math.round(endTime - startTime);
+
+        let data;
+        try {
+          data = await response.json();
+        } catch {
+          data = { _text: await response.text() };
+        }
+        const responseText = JSON.stringify(data, null, 2);
+
+        // 自动保存登录 Token
+        if (apiKey === 'auth-login' && data.success && data.token) {
+          setAuthToken(data.token);
+        }
+
+        const statusClass = response.ok ? 'status-success' : 'status-error';
+        responseEl.innerHTML = `
+          <div class="response-meta">
+            <span class="response-status ${statusClass}">${response.status} ${response.statusText}</span>
+            <span class="response-time">⏱️ ${responseTime} ms</span>
+            <span>📦 ${new Blob([responseText]).size} bytes</span>
+          </div>
+          <div class="response-body">${responseText}</div>
+        `;
+
+        updateStats(responseTime, response.ok);
+
+      } catch (error) {
+        const endTime = performance.now();
+        const responseTime = Math.round(endTime - startTime);
+        responseEl.innerHTML = `
+          <div class="response-meta">
+            <span class="response-status status-error">Error</span>
+            <span class="response-time">⏱️ ${responseTime} ms</span>
+          </div>
+          <div class="response-body" style="color: #ef4444;">请求失败：${error.message}\n\n请确保:\n1. API 服务正在运行 (http://localhost:3000)\n2. 网络连接正常</div>
+        `;
+        updateStats(responseTime, false);
+      }
+    }
+
+    async function runStabilityTest() {
+      const apiKey = document.getElementById('stability-api').value;
+      const count = parseInt(document.getElementById('stability-count').value) || 10;
+      const responseEl = document.getElementById('response-stability');
+      
+      responseEl.classList.add('show');
+      responseEl.innerHTML = '<div class="loading"><div class="spinner"></div> 正在执行稳定性测试...</div>';
+
+      const results = [];
+      let successCount = 0;
+      let totalTime = 0;
+      let minTime = Infinity;
+      let maxTime = 0;
+
+      for (let i = 0; i < count; i++) {
+        const startTime = performance.now();
+        try {
+          const config = apiConfigs[apiKey];
+          const url = BASE_URL + (typeof config.path === 'function' ? config.path() : config.path);
+          const response = await fetch(url, { 
+            method: config.method,
+            headers: { 'Content-Type': 'application/json' }
+          });
+          const endTime = performance.now();
+          const responseTime = Math.round(endTime - startTime);
+          
+          results.push({ success: response.ok, time: responseTime });
+          if (response.ok) successCount++;
+          totalTime += responseTime;
+          minTime = Math.min(minTime, responseTime);
+          maxTime = Math.max(maxTime, responseTime);
+
+          responseEl.innerHTML = `
+            <div style="color: #94a3b8; margin-bottom: 8px;">进度：${i + 1} / ${count}</div>
+            <div style="display: flex; gap: 4px; flex-wrap: wrap; margin-bottom: 12px;">
+              ${results.map(r => `
+                <span style="padding: 2px 6px; border-radius: 4px; font-size: 11px; background: ${r.success ? '#10b981' : '#ef4444'}; color: white;">
+                  ${r.time}ms
+                </span>
+              `).join('')}
+            </div>
+          `;
+        } catch (error) {
+          results.push({ success: false, time: 0, error: error.message });
+        }
+      }
+
+      const avgTime = Math.round(totalTime / count);
+      const successRate = ((successCount / count) * 100).toFixed(1);
+
+      responseEl.innerHTML = `
+        <div class="response-meta">
+          <span class="response-status ${successCount === count ? 'status-success' : 'status-error'}">
+            完成 ${successCount}/${count}
+          </span>
+          <span>成功率：${successRate}%</span>
+        </div>
+        <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-bottom: 12px;">
+          <div style="background: #0f172a; padding: 12px; border-radius: 6px; text-align: center;">
+            <div style="font-size: 20px; font-weight: 700; color: #10b981;">${minTime}</div>
+            <div style="font-size: 11px; color: #94a3b8;">最小 (ms)</div>
+          </div>
+          <div style="background: #0f172a; padding: 12px; border-radius: 6px; text-align: center;">
+            <div style="font-size: 20px; font-weight: 700; color: #667eea;">${avgTime}</div>
+            <div style="font-size: 11px; color: #94a3b8;">平均 (ms)</div>
+          </div>
+          <div style="background: #0f172a; padding: 12px; border-radius: 6px; text-align: center;">
+            <div style="font-size: 20px; font-weight: 700; color: #f59e0b;">${maxTime}</div>
+            <div style="font-size: 11px; color: #94a3b8;">最大 (ms)</div>
+          </div>
+        </div>
+        <div style="color: #94a3b8; font-size: 12px;">
+          响应时间分布：<br>
+          ${results.map((r, i) => `${i + 1}. ${r.success ? '✅' : '❌'} ${r.time}ms${r.error ? ' - ' + r.error : ''}`).join('<br>')}
+        </div>
+      `;
+    }
+
+    // 初始化：检查是否有保存的 token
+    window.addEventListener('DOMContentLoaded', () => {
+      const savedToken = localStorage.getItem('health_residency_token');
+      if (savedToken) {
+        setAuthToken(savedToken);
+      }
+    });
+
+    // 自动保存 token 到 localStorage
+    const originalSetAuthToken = setAuthToken;
+    setAuthToken = (token) => {
+      originalSetAuthToken(token);
+      localStorage.setItem('health_residency_token', token);
+    };
+  </script>
+</body>
+</html>

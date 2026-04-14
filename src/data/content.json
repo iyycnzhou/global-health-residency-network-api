@@ -1,0 +1,2495 @@
+{
+  "messages": {
+    "zh-CN": {
+      "brand": {
+        "name": "VITARES - 中国健康驻留与医疗协调服务",
+        "shortName": "VITARES",
+        "tagline": "国际客户的中国健康服务伙伴"
+      },
+      "nav": {
+        "home": "首页",
+        "residency": "健康驻留",
+        "services": "方案与价格",
+        "membership": "会员计划",
+        "benefits": "服务权益",
+        "pricing": "价格方案",
+        "network": "咨询与评估",
+        "about": "关于我们",
+        "contact": "提交咨询",
+        "login": "登录",
+        "register": "注册"
+      },
+      "auth": {
+        "entry": "登录 / 注册",
+        "kicker": "Account Access",
+        "close": "关闭",
+        "tabLogin": "登录",
+        "tabRegister": "注册",
+        "tabReset": "忘记密码",
+        "loginTitle": "登录你的账户",
+        "loginDesc": "登录后可直接调用已保存档案、历史方案与后续跟进记录。",
+        "registerTitle": "创建你的账户",
+        "registerDesc": "注册与登录合并在同一个入口中，便于首次咨询用户快速完成建档与后续跟进。",
+        "registerStep1Title": "验证邮箱",
+        "registerStep1Desc": "首先验证你的邮箱地址，然后设置密码。",
+        "registerStep2Title": "个人信息",
+        "registerStep2Desc": "填写基本信息，完成账户创建。",
+        "resetTitle": "找回密码",
+        "resetDesc": "通过邮箱重置密码，之后可继续回到方案页完成提交。",
+        "captchaLabel": "图形验证码",
+        "captchaPlaceholder": "输入图中字符",
+        "captchaRefresh": "点击刷新验证码",
+        "captchaLoading": "加载中...",
+        "slideVerifyTitle": "滑动验证",
+        "slideInstruction": "向右滑动完成验证",
+        "verifySuccess": "验证成功",
+        "step1Done": "邮箱已验证",
+        "step2Current": "填写信息",
+        "emailVerified": "邮箱验证成功",
+        "verificationCodeRequired": "请输入验证码",
+        "codeSentWithHint": "✅ 验证码已发送！请打开邮箱查看并输入验证码。（2 分钟后可重发）",
+        "codeSentWithDevCode": "✅ 验证码已发送！测试码：{code}（2 分钟后可重发）",
+        "resendAvailable": "重新发送验证码",
+        "resendHint": "可在 {seconds} 秒后重发",
+        "invalidCode": "验证码错误，请重试",
+        "codeExpired": "验证码已过期，请重新获取",
+        "tooManyAttempts": "尝试次数过多，请重新获取验证码",
+        "accountExists": "该邮箱已注册，请直接登录",
+        "accountNotFound": "该邮箱未注册，请先注册账户",
+        "invalidPassword": "密码错误，请重试",
+        "loginRequired": "请先登录",
+        "google": "Google 快捷登录",
+        "wechat": "微信快捷登录",
+        "alipay": "支付宝快捷登录",
+        "email": "邮箱登录",
+        "name": "姓名",
+        "phone": "手机号 / WhatsApp",
+        "password": "密码",
+        "namePlaceholder": "请输入姓名",
+        "phonePlaceholder": "请输入手机号或 WhatsApp",
+        "emailPlaceholder": "请输入邮箱地址",
+        "passwordPlaceholder": "请输入密码",
+        "googleCta": "使用 Google 一键继续",
+        "wechatCta": "使用微信授权继续",
+        "alipayCta": "使用支付宝授权继续",
+        "providerLoginDesc": "适合回访用户快速登录，减少重复输入并直接回到方案配置流程。",
+        "providerRegisterDesc": "适合首次来访用户快速注册。授权后可自动补齐基础身份信息并创建账户。",
+        "continueWithProvider": "继续授权",
+        "createAccount": "Create Account",
+        "loginButton": "立即登录",
+        "confirmPassword": "确认密码",
+        "confirmPasswordPlaceholder": "请再次输入密码",
+        "verificationCode": "邮箱验证码",
+        "verificationCodePlaceholder": "输入 6 位验证码",
+        "sendCode": "发送验证码",
+        "resendCode": "重新发送验证码",
+        "verifyAndCreate": "验证并创建账户",
+        "verifyAndContinue": "验证并继续",
+        "completeRegister": "完成注册",
+        "codeSent": "验证码已发送，请检查邮箱。",
+        "registerSuccess": "注册成功，已自动登录。",
+        "loginSuccess": "登录成功。",
+        "registerError": "注册失败，请检查信息是否正确。",
+        "loginError": "登录失败，请检查邮箱和密码是否正确。",
+        "rememberMe": "记住我",
+        "forgotPassword": "忘记密码？",
+        "orLoginWith": "或使用以下方式登录",
+        "noAccount": "没有账号？",
+        "hasAccount": "已有账号？",
+        "loading": "处理中...",
+        "code": "验证码",
+        "resetEmailLabel": "注册邮箱",
+        "resetEmailPlaceholder": "输入用于注册的邮箱地址",
+        "resetAction": "发送重置链接",
+        "logout": "退出登录",
+        "userMenu": {
+          "personalInfo": "个人资料",
+          "orders": "我的订单",
+          "security": "账户安全"
+        },
+        "errors": {
+          "emailRequired": "请输入邮箱地址",
+          "emailInvalid": "邮箱格式不正确",
+          "passwordRequired": "请输入密码",
+          "passwordTooShort": "密码长度至少为 6 位",
+          "passwordMismatch": "两次输入的密码不一致",
+          "nameRequired": "请输入姓名",
+          "verificationCodeRequired": "请输入验证码"
+        },
+        "featureFreeRegister": "免费注册成为会员",
+        "featureExclusiveService": "享受专属健康服务",
+        "featureProfessionalConsult": "获取专业医疗咨询",
+        "codePlaceholder": "请输入验证码（测试环境：123456）",
+        "codeSendError": "发送失败，请重试",
+        "footerNote": "当前版本以邮箱登录为主：登录使用邮箱+密码，注册使用邮箱验证码，找回密码继续通过邮箱重置链接完成。"
+      },
+      "profile": {
+        "title": "个人中心",
+        "subtitle": "管理您的个人信息、安全设置和订单记录",
+        "nav": {
+          "profile": "个人资料",
+          "security": "账户安全",
+          "orders": "订单管理",
+          "settings": "账户设置"
+        },
+        "profile": {
+          "title": "个人信息",
+          "desc": "更新您的个人信息和联系方式",
+          "email": "邮箱地址",
+          "emailPlaceholder": "请输入邮箱",
+          "emailHint": "邮箱地址不可修改",
+          "name": "姓名",
+          "namePlaceholder": "请输入姓名",
+          "phone": "手机号",
+          "phonePlaceholder": "请输入手机号",
+          "language": "偏好语言",
+          "save": "保存",
+          "saving": "保存中..."
+        },
+        "security": {
+          "title": "账户安全",
+          "desc": "修改密码和安全设置",
+          "currentPassword": "当前密码",
+          "currentPasswordPlaceholder": "请输入当前密码",
+          "newPassword": "新密码",
+          "newPasswordPlaceholder": "请输入新密码",
+          "confirmPassword": "确认密码",
+          "confirmPasswordPlaceholder": "请再次输入新密码",
+          "save": "保存",
+          "saving": "保存中..."
+        },
+        "orders": {
+          "title": "订单管理",
+          "desc": "查看和管理您的订单记录",
+          "empty": "暂无订单",
+          "orderId": "订单编号",
+          "serviceName": "服务名称",
+          "status": "状态",
+          "date": "下单时间",
+          "amount": "金额",
+          "pending": "待处理",
+          "paid": "已支付",
+          "completed": "已完成",
+          "cancelled": "已取消"
+        },
+        "settings": {
+          "title": "账户设置",
+          "desc": "管理账户偏好和通知设置",
+          "notifications": "通知设置",
+          "emailNotifications": "邮件通知",
+          "smsNotifications": "短信通知",
+          "privacy": "隐私设置",
+          "twoFactor": "双因素认证",
+          "deleteAccount": "删除账户",
+          "deleteAccountDesc": "删除后数据无法恢复",
+          "save": "保存"
+        }
+      },
+      "home": {
+        "eyebrow": "面向全球客户的中国健康驻留与医疗协调服务",
+        "title": "在中国,获得更安心、更体面的健康服务支持。",
+        "subtitle": "为国际客户与长期驻留家庭提供健康驻留规划、医疗协调支持与持续生活配套服务,帮助你在中国更安心地安排治疗、恢复与长期照护。",
+        "primaryCta": "预约咨询",
+        "secondaryCta": "了解健康驻留",
+        "trustEyebrow": "Integrated Health Residency",
+        "trustTitle": "值得信任的中国健康驻留服务网络",
+        "trustText": "我们提供的不只是咨询,而是一套围绕驻留、医疗协调与长期支持展开的在华健康服务安排。",
+        "heroImageAlt": "高端健康驻留空间",
+        "overlayLabel": "本期主推",
+        "overlayTitle": "把驻留、医疗与长期支持,整合成更安心的服务体验。",
+        "overlayText": "从第一次咨询开始,我们更重视您的节奏、隐私、感受与长期结果,让每一个安排都更从容、更稳妥。",
+        "metrics": [
+          {
+            "value": "双语服务",
+            "label": "中英双语沟通与跨文化服务支持"
+          },
+          {
+            "value": "全程陪伴",
+            "label": "从咨询到落地的连续协调与跟进"
+          },
+          {
+            "value": "长期支持",
+            "label": "覆盖驻留、调养、就医与家庭场景"
+          }
+        ],
+        "heroSlides": [
+          {
+            "image": "/images/home/hero-slide-residency.jpg",
+            "label": "健康驻留",
+            "title": "选择一个真正适合调养、恢复与安心生活的驻留环境。",
+            "text": "更安静、更舒适、更有节奏感的生活方式,是很多客户恢复状态的第一步。"
+          },
+          {
+            "image": "/images/home/hero-slide-medical.jpg",
+            "label": "医疗协调",
+            "title": "让体检、第二意见与就医安排,变得更清晰、更顺畅。",
+            "text": "我们帮助您理解流程、连接资源,并以更稳妥的方式完成关键医疗安排。"
+          },
+          {
+            "image": "/images/home/hero-slide-family.jpg",
+            "label": "家庭支持",
+            "title": "照顾的不只是一个人,而是一整个家庭的安心与生活质量。",
+            "text": "针对银发长住、陪同家属与长期生活安排,我们提供更稳妥、更有人情味的支持。"
+          }
+        ],
+        "storyBlocks": [
+          {
+            "eyebrow": "Health Residency",
+            "title": "健康驻留",
+            "text": "健康驻留适合希望在中国进行阶段性调养、恢复支持或长期健康管理的客户。我们协助安排适合的居住环境、日常支持与健康服务,让您在更放松、更有秩序的节奏中恢复状态、改善生活质量。",
+            "image": "/src/assets/home/health-residency.jpg",
+            "points": [
+              "可安排短期体验、中期调养与长期驻留计划",
+              "适合亚健康调理、银发长住与家庭陪伴场景",
+              "注重舒适、安全、稳定与持续支持"
+            ]
+          },
+          {
+            "eyebrow": "Medical Coordination",
+            "title": "医疗协调",
+            "text": "对于需要进一步体检、第二意见、专科就诊、术后恢复或跨机构衔接的客户,我们提供专业医疗协调支持。从信息沟通、流程安排到后续跟进,我们帮助您以更清晰、更稳妥的方式连接合适的医疗与康复资源。",
+            "image": "/images/home/medical-consultation.jpg",
+            "reverse": true,
+            "points": [
+              "高端体检与个性化健康评估",
+              "第二意见与专科医疗衔接",
+              "康复阶段支持与跨机构协调"
+            ]
+          }
+        ],
+        "capabilitiesEyebrow": "Core Capabilities",
+        "capabilitiesIntro": "从驻留规划到医疗协调,再到长期生活配套,我们提供的是一套真正可落地的整合式支持。",
+        "pillarsTitle": "我们实际提供什么",
+        "pillars": [
+          {
+            "title": "健康驻留规划",
+            "text": "围绕健康目标、停留周期与家庭安排,设计适合的驻留方式与支持节奏。"
+          },
+          {
+            "title": "医疗协调支持",
+            "text": "协助体检、专科就诊、治疗衔接与双语沟通,让跨机构流程更顺畅。"
+          },
+          {
+            "title": "长期生活配套",
+            "text": "覆盖住宿、恢复阶段安排、家庭照护支持与日常衔接,让驻留更稳定安心。"
+          }
+        ],
+        "capabilitiesEditorial": [
+          {
+            "title": "健康驻留规划",
+            "image": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1400&q=80",
+            "text": "不是简单安排住宿,而是围绕治疗、恢复与长期生活节奏,先把城市、环境、停留周期与支持方式规划清楚。",
+            "points": [
+              "匹配适合的城市、社区与驻留周期",
+              "兼顾治疗便利、恢复环境与家庭节奏",
+              "让客户在进入中国前就知道如何开始"
+            ]
+          },
+          {
+            "title": "医疗协调支持",
+            "image": "https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=1400&q=80",
+            "text": "面对医院、专科、检查、翻译和跨机构安排,客户最需要的不是更多信息,而是有人把流程真正接起来。",
+            "points": [
+              "协助体检、专科就诊与治疗衔接",
+              "支持双语沟通与关键节点安排",
+              "减少国际客户在本地医疗流程中的不确定性"
+            ]
+          },
+          {
+            "title": "长期生活配套",
+            "image": "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1400&q=80",
+            "text": "真正决定体验的,往往是治疗之外的那部分支持：住得是否稳定、恢复节奏是否合理、家人是否跟得上。",
+            "points": [
+              "连接住宿、恢复期安排与日常支持",
+              "兼顾家庭陪伴、照护协同与长期稳定性",
+              "让驻留从一次性安排变成可持续的生活支持"
+            ]
+          }
+        ],
+        "audiencesEyebrow": "Who This Is For",
+        "audiencesTitle": "适合哪些客户",
+        "audiencesIntro": "如果你正在中国安排治疗、恢复或长期陪伴支持,这类服务可能更适合你。",
+        "audiences": [
+          {
+            "title": "在中国安排治疗或复查的国际客户",
+            "text": "需要更顺畅地连接医院、医生、翻译沟通与在地流程安排。",
+            "image": "https://images.unsplash.com/photo-1584515933487-779824d29309?auto=format&fit=crop&w=1200&q=80"
+          },
+          {
+            "title": "需要恢复期安排的客户",
+            "text": "希望把医疗衔接、住宿环境与恢复节奏结合起来,减少转换过程中的不确定性。",
+            "image": "https://images.unsplash.com/photo-1515377905703-c4788e51af15?auto=format&fit=crop&w=1200&q=80"
+          },
+          {
+            "title": "为父母或家人安排长期支持的家庭",
+            "text": "需要兼顾医疗便利、日常照护、生活稳定性与陪伴体验。",
+            "image": "https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=1200&q=80"
+          },
+          {
+            "title": "重视隐私、效率与品质体验的客户",
+            "text": "希望减少不必要的折腾,以更从容、更体面的方式完成健康安排。",
+            "image": "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=1200&q=80"
+          },
+          {
+            "title": "希望减少等待时间并兼顾医疗效率与整体成本的客户",
+            "text": "适合不愿承受本国漫长排期、或希望在更高医疗效率与整体投入之间取得更优平衡的人群。",
+            "image": "https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=1200&q=80"
+          }
+        ],
+        "programsEyebrow": "Why Health Residency",
+        "programsTitle": "为什么不是单次就医,而是健康驻留",
+        "programsIntro": "对于很多国际客户来说,在中国的健康安排并不只是一次预约或一次治疗。真正影响体验的,是治疗前后的准备、居住环境、恢复节奏、家庭配套与持续支持。健康驻留指的正是这样一种更完整、更有秩序的安排方式。",
+        "programsLink": "查看健康驻留说明",
+        "programImageAlt": "健康驻留与医疗协调支持",
+        "methodEyebrow": "Service Journey",
+        "methodTitle": "您将如何开始这项服务",
+        "methodIntro": "从初步沟通到正式安排,我们希望整个过程都清晰、平稳,并始终有人负责跟进。",
+        "methodSteps": [
+          "初步咨询与需求了解",
+          "判断是否适合健康驻留或医疗协调支持",
+          "匹配合适的方向、地点与支持节奏",
+          "制定分阶段服务计划",
+          "执行、跟进与长期支持"
+        ],
+        "testimonialsEyebrow": "Why Clients Choose Us",
+        "testimonialsTitle": "为什么客户会选择 VITARES",
+        "testimonials": [
+          "帮助国际客户更顺畅地理解并连接中国本地健康服务体系。",
+          "兼顾治疗、恢复与日常安排,而不是只处理单一医疗环节。",
+          "更适合需要多阶段安排、家庭参与或恢复期管理的复杂需求。",
+          "更重视隐私、节奏与品质体验,让每一步都更从容。"
+        ],
+        "finalEyebrow": "Begin with Confidence",
+        "finalTitle": "让每一次来华健康安排,都从更安心的开始出发。",
+        "finalText": "如果您正在为自己或家人寻找在中国更稳妥、更舒适的健康驻留与医疗协调服务,欢迎与我们联系。"
+      },
+      "residency": {
+        "hero": {
+          "eyebrow": "Health Residency",
+          "title": "在中国，选择一种更具恢复力的生活方式。",
+          "subtitle": "为全球客户与长期驻留家庭提供健康驻留、医疗协调与持续支持。"
+        },
+        "definition": {
+          "eyebrow": "什么是健康驻留",
+          "title": "一种有结构的恢复性生活方式。",
+          "text": "健康驻留适合希望在中国进行阶段性调养、恢复支持或长期健康管理的客户。我们协助安排适合的居住环境、日常支持与健康服务,让您在更放松、更有秩序的节奏中恢复状态、改善生活质量。",
+          "points": [
+            "可安排短期体验、中期调养与长期驻留计划",
+            "适合亚健康调理、银发长住与家庭陪伴场景",
+            "注重舒适、安全、稳定与持续支持"
+          ]
+        },
+        "audience": {
+          "eyebrow": "适合人群",
+          "title": "面向特定的生活与健康情境。",
+          "items": [
+            {
+              "title": "亚健康调理",
+              "text": "适合长期疲劳、睡眠失衡、压力过大或需要系统调理身心状态的人群。"
+            },
+            {
+              "title": "治疗后恢复",
+              "text": "帮助客户从治疗阶段平稳过渡到恢复、调养与日常生活重建。"
+            },
+            {
+              "title": "银发长住康养",
+              "text": "为重视安全、陪伴、慢病管理与生活质量的长住型家庭需求提供支持。"
+            },
+            {
+              "title": "家庭陪伴",
+              "text": "为高净值家庭安排跨家庭成员的协调健康与生活支持。"
+            }
+          ]
+        },
+        "formats": {
+          "eyebrow": "驻留形式",
+          "title": "灵活时长，有结构支持。",
+          "items": [
+            {
+              "duration": "2–4 周",
+              "text": "健康驻留的入门体验——了解环境、感受节奏，再决定是否长期安排。"
+            },
+            {
+              "duration": "1–6 个月",
+              "text": "有结构的健康管理，配合协调的医疗预约、康养项目与日常支持。"
+            },
+            {
+              "duration": "6 个月以上",
+              "text": "持续的健康监护、连续的照护协调，为将中国作为长期基地的客户提供稳定安排。"
+            }
+          ]
+        },
+        "network": {
+          "eyebrow": "支持网络",
+          "title": "精心筛选的可信资源网络。",
+          "text": "健康驻留依托于一个经过筛选的机构与专业人士网络。我们协调这些资源——确保每位客户在合适的时间获得合适的支持。"
+        },
+        "resources": {
+          "medical": {
+            "label": "A",
+            "title": "医疗服务资源",
+            "intro": "协调医疗资源的可及性是健康驻留的核心。我们与领先的医院和专科诊所合作，安排筛查、咨询与持续照护——始终注重连续性与清晰度。",
+            "paragraphs": [
+              "主要城市的国际标准综合医院为日常诊疗与专科转诊提供基础。针对特定病症，我们协调心血管、肿瘤与康复专科中心的就医渠道。",
+              "高端体检与预防保健项目，适合需要定期监测但无活跃治疗需求的客户。"
+            ],
+            "visuals": {
+              "care": "协调照护",
+              "records": "病历与资料整理",
+              "appointments": "预约安排"
+            }
+          },
+          "tcm": {
+            "label": "B",
+            "title": "中医与康养",
+            "intro": "与常规医疗相辅相成的疗法，支持恢复、平衡与持续健康——由持证从业者提供。",
+            "items": [
+              {
+                "title": "针灸与艾灸",
+                "text": "传统技法，用于疼痛管理与能量调节。"
+              },
+              {
+                "title": "中药调理",
+                "text": "由合格中医师开具并监测的个性化配方。"
+              },
+              {
+                "title": "推拿与治疗性按摩",
+                "text": "用于恢复、放松与循环支持的手法治疗。"
+              },
+              {
+                "title": "气功与正念",
+                "text": "引导呼吸、动作与心理清明的练习。"
+              }
+            ]
+          },
+          "living": {
+            "label": "C",
+            "title": "高端酒店与驻留安排",
+            "intro": "您住在哪里，影响您如何恢复。我们与精选酒店和服务式公寓合作，提供舒适、健康的居住环境。",
+            "items": [
+              {
+                "title": "市中心服务式公寓",
+                "text": "位于城市中心的设施齐全公寓，邻近医疗设施、国际餐饮与日常便利。"
+              },
+              {
+                "title": "康养一体酒店",
+                "text": "配备泳池、水疗与专属健康楼层的物业，适合长期停留。"
+              },
+              {
+                "title": "静谧休养环境",
+                "text": "位于城市外的低密度环境，专为最小干扰的恢复性停留而设计。"
+              }
+            ]
+          },
+          "cultural": {
+            "label": "D",
+            "title": "文化目的地与疗愈环境",
+            "intro": "恢复不仅是医疗层面的。我们精选有助于心理与情绪健康的文化与自然环境。",
+            "items": [
+              {
+                "title": "历史与文化场所",
+                "text": "博物馆、遗产建筑与文化地标——可根据您的日程安排导览或自主参观。"
+              },
+              {
+                "title": "自然休养地",
+                "text": "以恢复性环境著称的山地、湖泊与森林区域，住宿选择从精品旅馆到康养度假村。"
+              },
+              {
+                "title": "正念与冥想中心",
+                "text": "用于反思与练习的安静空间——从单日静修到数周沉浸体验。"
+              }
+            ]
+          }
+        },
+        "cta": {
+          "eyebrow": "开启您的驻留",
+          "title": "开始规划您在中国的健康驻留。",
+          "text": "我们为每位客户单独设计合适的驻留结构、地点与支持级别。",
+          "button": "预约咨询"
+        }
+      },
+      "membership": {
+        "eyebrow": "会员计划",
+        "title": "选择适合您的会员计划",
+        "subtitle": "从入门体验到尊享服务，三档会员计划满足不同需求。基础会员适合初次尝试，中级会员提供定期来华和基础医疗协调，高级会员享有全方位医疗协调和专属管家服务。",
+        "features": {
+          "residency": "专属驻留住宿",
+          "medical": "专业医疗协调",
+          "insurance": "专项医疗保险"
+        },
+        "planName": {
+          "basic": "基础会员",
+          "premium": "中级会员",
+          "vip": "高级会员"
+        },
+        "recommended": "推荐",
+        "basic": {
+          "eyebrow": "Basic Membership",
+          "heroTitle": "基础会员",
+          "heroSubtitle": "入门体验，轻松开启健康驻留之旅",
+          "price": "$1,999",
+          "perYear": "/年",
+          "coreBenefits": "核心权益",
+          "coreBenefitsSubtitle": "为您精心设计的基础服务组合",
+          "features": {
+            "trips": {
+              "title": "1次来华安排",
+              "desc": "不超过15天，全年1次来华机会"
+            },
+            "stay": {
+              "title": "1张床位驻留",
+              "desc": "15天/年免费住宿，标准间"
+            },
+            "exam": {
+              "title": "1次标准体检",
+              "desc": "三甲医院基础套餐，全面健康检查"
+            },
+            "insurance": {
+              "title": "$50,000 医疗保险",
+              "desc": "基础医疗保险保障"
+            }
+          },
+          "serviceList": "详细服务清单",
+          "serviceListSubtitle": "基础会员包含的所有服务项目",
+          "services": {
+            "travel": {
+              "title": "来华旅游服务",
+              "item1": "1次来华安排，不超过15天",
+              "item2": "机场接送服务",
+              "item3": "基础住宿安排（标准间）",
+              "item4": "中文/英文协调服务"
+            },
+            "residency": {
+              "title": "驻留服务",
+              "item1": "1张床位驻留（15天/年）",
+              "item2": "标准间住宿",
+              "item3": "医疗协调服务",
+              "item4": "体检报告解读"
+            },
+            "medical": {
+              "title": "医疗体检服务",
+              "item1": "1次标准体检套餐",
+              "item2": "三甲医院体检",
+              "item3": "体检报告解读",
+              "item4": "$50,000 医疗保险"
+            },
+            "familySharing": {
+              "title": "家庭共享",
+              "item1": "仅本人使用",
+              "item2": "无家庭共享功能"
+            },
+            "excluded": {
+              "title": "不包含的服务",
+              "item1": "❌ 家庭共享",
+              "item2": "❌ 中医理疗",
+              "item3": "❌ 第二诊疗意见",
+              "item4": "❌ 绿色通道",
+              "item5": "❌ 陪诊服务",
+              "item6": "❌ 专属健康顾问",
+              "item7": "❌ 专属客服",
+              "item8": "❌ 手术安排"
+            }
+          },
+          "cta": {
+            "title": "现在加入基础会员",
+            "subtitle": "开启您的健康驻留之旅，体验专业的来华服务",
+            "button": "立即加入会员"
+          }
+        },
+        "premium": {
+          "eyebrow": "Premium Membership",
+          "heroTitle": "中级会员",
+          "heroSubtitle": "定期来华，享受全面医疗协调服务",
+          "price": "$9,999",
+          "perYear": "/年",
+          "coreBenefits": "核心权益",
+          "coreBenefitsSubtitle": "为您精心设计的全面服务组合",
+          "features": {
+            "trips": {
+              "title": "2次来华安排",
+              "desc": "每次不超过15天，全年2次来华机会"
+            },
+            "stay": {
+              "title": "1张床位驻留",
+              "desc": "30天/年免费住宿，标准间"
+            },
+            "exam": {
+              "title": "1次深度体检",
+              "desc": "三甲医院高级套餐，全面深度检查"
+            },
+            "tcm": {
+              "title": "1次中医理疗",
+              "desc": "1次/年中医调理服务"
+            },
+            "coordination": {
+              "title": "医疗路径协调",
+              "desc": "专业医疗资源匹配与协调"
+            },
+            "secondOpinion": {
+              "title": "第二诊疗意见",
+              "desc": "1次/年专家会诊建议"
+            },
+            "greenChannel": {
+              "title": "医疗绿色通道",
+              "desc": "5天优先就医通道申请"
+            },
+            "escort": {
+              "title": "基础陪诊服务",
+              "desc": "3天/年专业陪诊"
+            },
+            "insurance": {
+              "title": "10万医疗保险",
+              "desc": "VITARES专项医疗保险，专项赔付"
+            },
+            "healthAdvisor": {
+              "title": "专属健康顾问",
+              "desc": "1对1健康咨询，个性化方案"
+            }
+          },
+          "cta": {
+            "title": "现在加入中级会员",
+            "subtitle": "享受全面医疗协调服务，定期来华健康检查",
+            "button": "立即加入会员"
+          }
+        },
+        "vip": {
+          "eyebrow": "VIP Membership",
+          "heroTitle": "高级会员",
+          "heroSubtitle": "尊享服务，全面医疗协调，专属管家",
+          "price": "$29,999",
+          "perYear": "/年",
+          "coreBenefits": "核心权益",
+          "benefitsSubtitle": "为您精心设计的尊享服务组合",
+          "features": {
+            "unlimitedTrips": {
+              "title": "4次来华安排",
+              "desc": "每次不超过15天，全年4次来华机会"
+            },
+            "suiteStay": {
+              "title": "套房驻留",
+              "desc": "60天/年，套房住宿"
+            },
+            "unlimitedExams": {
+              "title": "2次深度体检",
+              "desc": "深度体检，每年2次"
+            },
+            "tcmTherapy": {
+              "title": "2次中医理疗",
+              "desc": "2次/年中医调理服务"
+            },
+            "familySharing": {
+              "title": "5人家庭共享",
+              "desc": "会员本人+4名家庭成员"
+            },
+            "medicalCoordination": {
+              "title": "医疗路径协调",
+              "desc": "不限次专业医疗资源协调"
+            },
+            "secondOpinion": {
+              "title": "第二诊疗意见",
+              "desc": "不限次专家会诊建议"
+            },
+            "surgeryArrangement": {
+              "title": "手术安排协调",
+              "desc": "不限次手术资源对接"
+            },
+            "greenChannel": {
+              "title": "医疗绿色通道",
+              "desc": "不限次优先就医通道"
+            },
+            "escortService": {
+              "title": "全程陪诊服务",
+              "desc": "全程专业陪诊"
+            },
+            "topResources": {
+              "title": "顶级医疗资源",
+              "desc": "三甲医院顶级专家对接"
+            },
+            "multiConsultation": {
+              "title": "多科室会诊",
+              "desc": "跨科室专家联合会诊"
+            },
+            "recoveryTracking": {
+              "title": "术后康复跟踪",
+              "desc": "术后康复全程跟进"
+            },
+            "insurance": {
+              "title": "50万医疗保险",
+              "desc": "VITARES专项，国际医疗支持"
+            },
+            "healthAdvisor": {
+              "title": "专属健康顾问",
+              "desc": "1对1健康咨询，个性化方案"
+            },
+            "support": {
+              "title": "专属客服",
+              "desc": "7x24小时专属客服，快速响应"
+            },
+            "privateAdvisor": {
+              "title": "私人顾问",
+              "desc": "全程陪同，最高隐私保护"
+            },
+            "butlerService": {
+              "title": "管家服务",
+              "desc": "全天候专属管家，代办一切"
+            }
+          },
+          "cta": {
+            "title": "现在加入高级会员",
+            "subtitle": "尊享全面医疗协调服务，专属管家全程服务",
+            "button": "立即加入会员"
+          }
+        },
+        "planBasic": {
+          "name": "基础会员",
+          "trips": "2次来华旅游",
+          "stay": "1张床位驻留（14天/年）",
+          "exam": "1次标准体检",
+          "family": "1人家庭共享",
+          "noInsurance": "无医疗保险"
+        },
+        "planPremium": {
+          "name": "中级会员",
+          "trips": "5次来华旅游",
+          "stay": "2张床位驻留（50天/年）",
+          "exam": "1次深度体检",
+          "therapy": "1次中医理疗/年",
+          "family": "3人家庭共享",
+          "coordination": "医疗路径协调",
+          "secondOpinion": "第二诊疗意见（2次/年）",
+          "greenChannel": "医疗绿色通道",
+          "escort": "基础陪诊（5天/年）",
+          "insurance": "$100K医疗保险",
+          "healthAdvisor": "专属健康顾问",
+          "support": "专属客服"
+        },
+        "planVIP": {
+          "name": "高级会员",
+          "trips": "不限来华次数",
+          "stay": "套房/别墅驻留（不限时）",
+          "exam": "不限体检次数",
+          "therapy": "2次中医理疗/年",
+          "family": "5人家庭共享",
+          "coordination": "医疗路径协调（不限次）",
+          "secondOpinion": "第二诊疗意见（不限次）",
+          "surgery": "手术安排（不限次）",
+          "greenChannel": "医疗绿色通道（不限次）",
+          "escort": "全程陪诊（不限天）",
+          "resource": "顶级医疗资源对接",
+          "consultation": "多科室会诊",
+          "recovery": "术后康复跟踪",
+          "insurance": "$500K医疗保险",
+          "healthAdvisor": "专属健康顾问",
+          "support": "专属客服",
+          "privateAdvisor": "私人顾问",
+          "butler": "管家服务"
+        },
+        "viewDetails": "查看权益详情",
+        "joinNow": "立即加入",
+        "comparison": {
+          "title": "会员权益对比",
+          "annualFee": "年费",
+          "trips": "来华次数",
+          "stay": "驻留服务",
+          "therapy": "中医理疗",
+          "medicalCoordination": "医疗路径协调",
+          "secondOpinion": "第二诊疗意见",
+          "surgery": "手术安排",
+          "greenChannel": "医疗绿色通道",
+          "escort": "陪诊服务",
+          "exam": "体检服务",
+          "family": "家庭共享人数",
+          "insurance": "医疗保险",
+          "healthAdvisor": "专属健康顾问",
+          "support": "专属客服",
+          "privateAdvisor": "私人顾问",
+          "butler": "管家服务"
+        },
+        "insurance": {
+          "title": "医疗保险说明",
+          "subtitle": "VITARES专项医疗保险，为您提供全方位医疗保障",
+          "comparison": "会员医疗保险对比",
+          "premiumAmount": "10 万美元医疗保险",
+          "vipAmount": "50 万美元医疗保险",
+          "importantTitle": "重要说明：",
+          "importantText": "本保险为 VITARES 专项医疗保险，必须到指定医院就诊才能获得赔付。",
+          "viewDetails": "查看详细说明 →",
+          "noInsurance": "不包含医疗保险",
+          "noLimit": "无保险额度",
+          "hospitals": "指定医院清单",
+          "hospitalsNote": "必须在以下指定医院就诊才能获得医疗保险赔付",
+          "coverage": "赔付范围",
+          "coverageSubtitle": "本保险覆盖的医疗费用范围",
+          "inpatient": "住院费用",
+          "surgery": "手术费用",
+          "medication": "药品费用",
+          "exams": "检查费用",
+          "emergency": "急诊费用",
+          "outpatient": "门诊费用",
+          "process": "理赔流程",
+          "processSubtitle": "简单快捷的理赔流程",
+          "step1": "就诊",
+          "step1Desc": "在指定医院就诊，保留所有医疗票据和病历资料",
+          "step2": "提交申请",
+          "step2Desc": "在会员中心提交理赔申请，上传医疗票据和相关材料",
+          "step3": "审核",
+          "step3Desc": "VITARES团队审核材料，确认符合赔付条件",
+          "step4": "赔付",
+          "step4Desc": "审核通过后1-5个工作日内赔付到指定账户",
+          "notice": "重要说明",
+          "notice1": "必须在指定医院就诊才能获得医疗保险赔付",
+          "notice2": "就诊时必须使用会员身份登记",
+          "notice3": "保留所有医疗票据和病历资料，至少保存1年",
+          "notice4": "理赔申请需在就诊后30天内提交",
+          "notice5": "保险额度为每年累计上限，超出部分需自行承担",
+          "notice6": "保险仅覆盖医疗费用，不包括住宿、交通等其他费用",
+          "header": "医疗保险",
+          "vitaresInsurance": "VITARES 专项医疗保险",
+          "cities": {
+            "beijing": "北京",
+            "shanghai": "上海",
+            "guangzhou": "广州",
+            "shenzhen": "深圳",
+            "hangzhou": "杭州",
+            "sanya": "三亚"
+          },
+          "hospitalList": {
+            "beijing": {
+              "hospital1": "北京协和医院",
+              "hospital2": "301 医院",
+              "hospital3": "中日友好医院"
+            },
+            "shanghai": {
+              "hospital1": "上海瑞金医院",
+              "hospital2": "上海华山医院",
+              "hospital3": "上海中山医院"
+            },
+            "guangzhou": {
+              "hospital1": "中山大学附属第一医院",
+              "hospital2": "广东省人民医院"
+            },
+            "shenzhen": {
+              "hospital1": "深圳市人民医院",
+              "hospital2": "北京大学深圳医院"
+            },
+            "hangzhou": {
+              "hospital1": "浙江大学医学院附属第一医院"
+            },
+            "sanya": {
+              "hospital1": "解放军总医院海南医院"
+            }
+          },
+          "coverageDesc": {
+            "inpatient": "指定医院住院期间的床位费、护理费、治疗费",
+            "surgery": "指定医院手术费、麻醉费、手术材料费",
+            "medication": "指定医院处方药品费用",
+            "exams": "指定医院各类医学检查费用",
+            "emergency": "指定医院急诊费用",
+            "outpatient": "指定医院门诊挂号费、诊疗费"
+          },
+          "cta": {
+            "title": "了解更多会员权益",
+            "subtitle": "选择适合您的会员计划，享受全方位医疗保障",
+            "button": "查看会员计划"
+          }
+        },
+        "faq": {
+          "title": "常见问题",
+          "subtitle": "关于会员计划的常见问题解答",
+          "categories": {
+            "all": "全部",
+            "eligibility": "会员资格",
+            "benefits": "会员权益",
+            "medical": "医疗保险",
+            "payment": "付款方式",
+            "other": "其他"
+          },
+          "questions": {
+            "transferable": "会员可以转让吗？",
+            "transferableAnswer": "会员不可转让，但可以添加家庭成员到家庭共享列表，家庭成员可享受相应的会员权益。",
+            "validity": "会员有效期多久？",
+            "validityAnswer": "会员有效期为1年，从激活日期开始计算。到期前30天可续费，续费后有效期顺延1年。",
+            "upgrade": "可以中途升级会员等级吗？",
+            "upgradeAnswer": "可以，会员可以随时升级到更高等级，只需补足差价即可。升级后立即享受新等级的权益。",
+            "unusedTrips": "会员到期后未使用的来华次数怎么办？",
+            "unusedTripsAnswer": "未使用的来华次数不能结转到下一年，建议合理安排来华时间，充分利用会员权益。",
+            "familyUse": "家庭成员如何使用会员权益？",
+            "familyUseAnswer": "在会员中心添加家庭成员信息，家庭成员可以使用相应的来华、体检、医疗保险等权益。不同等级的家庭共享人数不同。",
+            "tripCalculation": "来华次数如何计算？",
+            "tripCalculationAnswer": "来华次数以实际出发和返回日期为准，每次来华不超过规定的天数。未使用的来华次数不会结转到下一年。",
+            "stayFlexibility": "驻留服务可以分开使用吗？",
+            "stayFlexibilityAnswer": "可以，驻留天数可以灵活安排，但必须在有效期内使用完所有天数。建议提前预约。",
+            "examChoice": "体检可以指定医院吗？",
+            "examChoiceAnswer": "可以，会员可以选择指定医院进行体检。建议提前预约，确保有合适的体检时间。",
+            "claimProcess": "医疗保险如何赔付？",
+            "claimProcessAnswer": "在指定医院就诊后，保留所有医疗票据，在会员中心提交理赔申请，上传材料，审核确认后1-5个工作日内赔付到指定账户。",
+            "coverage": "医疗保险覆盖哪些费用？",
+            "coverageAnswer": "医疗保险覆盖住院费用、手术费用、药品费用、检查费用、急诊费用和门诊费用。不包括住宿、交通等其他费用。",
+            "designatedHospitals": "必须在指定医院就诊吗？",
+            "designatedHospitalsAnswer": "是的，必须在指定医院就诊才能获得医疗保险赔付。指定医院清单请查看医疗保险说明页面。",
+            "cumulative": "保险额度是累计的吗？",
+            "cumulativeAnswer": "是的，保险额度为每年累计上限，超出部分需自行承担。保险额度每年1月1日重置。",
+            "paymentMethods": "支持哪些付款方式？",
+            "paymentMethodsAnswer": "支持信用卡、借记卡、银行转账和微信支付等多种付款方式。",
+            "installment": "可以分期付款吗？",
+            "installmentAnswer": "支持分期付款，具体分期方案请在加入会员时选择合适的付款方式。",
+            "refund": "可以退款吗？",
+            "refundAnswer": "会员购买后30天内，如未使用任何权益，可申请全额退款。超过30天或已使用权益，不予退款。",
+            "contact": "如何联系客服？",
+            "contactAnswer": "会员可通过会员中心的在线客服、电话或邮箱联系我们的客服团队，客服工作时间7x24小时。",
+            "trial": "可以体验吗？",
+            "trialAnswer": "基础会员是体验型会员，适合初次尝试的客户。如需更多权益，建议升级到中级或高级会员。",
+            "promotions": "会员有优惠活动吗？",
+            "promotionsAnswer": "我们会不定期推出会员优惠活动，请关注官网公告或会员中心通知。",
+            "security": "会员数据安全吗？",
+            "securityAnswer": "我们采用银行级加密技术保护会员数据，严格遵守数据保护法规，确保会员信息安全。"
+          }
+        },
+        "join": {
+          "eyebrow": "Join Membership",
+          "title": "加入会员",
+          "subtitle": "选择适合您的会员计划，开启健康驻留之旅",
+          "selectPlan": "选择会员计划",
+          "planNote": "根据您的需求选择最合适的会员等级",
+          "features": {
+            "basic": [
+              "2 次来华",
+              "1 张床位驻留（14 天/年）",
+              "1 次标准体检",
+              "1 人家庭",
+              "无医疗保险"
+            ],
+            "premium": [
+              "5 次来华",
+              "2 张床位驻留（50 天/年）",
+              "1 次深度体检",
+              "1 次中医理疗/年",
+              "3 人家庭",
+              "医疗路径协调",
+              "第二诊疗意见（2 次/年）",
+              "医疗绿色通道",
+              "基础陪诊（5 天/年）",
+              "$100K 医疗保险"
+            ],
+            "vip": [
+              "不限来华",
+              "套房/别墅驻留（不限时）",
+              "不限体检",
+              "2 次中医理疗/年",
+              "5 人家庭",
+              "医疗路径协调（不限次）",
+              "第二诊疗意见（不限次）",
+              "手术安排（不限次）",
+              "医疗绿色通道（不限次）",
+              "全程陪诊（不限天）",
+              "顶级医疗资源对接",
+              "多科室会诊",
+              "术后康复跟踪",
+              "$500K 医疗保险",
+              "管家服务"
+            ]
+          },
+          "fillInfo": "填写会员信息",
+          "infoNote": "请填写您的个人信息，我们将为您创建会员账户",
+          "firstName": "名",
+          "lastName": "姓",
+          "email": "邮箱",
+          "phone": "电话",
+          "nationality": "国籍",
+          "selectNationality": "请选择国籍",
+          "nationalityOptions": {
+            "US": "美国",
+            "UK": "英国",
+            "CA": "加拿大",
+            "AU": "澳大利亚",
+            "SG": "新加坡",
+            "JP": "日本",
+            "KR": "韩国",
+            "DE": "德国",
+            "FR": "法国",
+            "OTHER": "其他"
+          },
+          "birthday": "出生日期",
+          "address": "地址",
+          "agreeTerms": "我已阅读并同意",
+          "terms": "会员服务条款",
+          "privacy": "隐私政策",
+          "submit": "提交申请",
+          "needHelp": "需要帮助？",
+          "helpNote": "联系我们的客服团队，获取更多帮助",
+          "viewFAQ": "查看常见问题",
+          "perYear": "/年",
+          "continue": "继续",
+          "back": "返回",
+          "name": "姓名",
+          "plan": "会员计划",
+          "amount": "支付金额",
+          "orderNumber": "订单号",
+          "orderInfo": "订单信息",
+          "contactInfo": "联系信息",
+          "orderSummary": "订单摘要",
+          "total": "总计",
+          "securePayment": "安全加密支付，请放心填写",
+          "creatingOrder": "正在生成订单",
+          "pleaseWait": "请稍候...",
+          "payNow": "立即支付",
+          "paymentMethod": "支付方式",
+          "steps": {
+            "info": "信息填报",
+            "payment": "开始支付",
+            "confirm": "确认支付",
+            "processing": "生成订单",
+            "complete": "完成"
+          },
+          "step1": {
+            "title": "填写基本信息",
+            "subtitle": "请填写您的联系信息，方便我们与您沟通"
+          },
+          "step2": {
+            "title": "选择支付方式",
+            "subtitle": "支持多种支付方式，安全便捷"
+          },
+          "step3": {
+            "title": "确认订单信息",
+            "subtitle": "请仔细核对您的信息和订单详情"
+          },
+          "step4": {
+            "title": "正在处理",
+            "subtitle": "我们正在为您生成订单"
+          },
+          "step5": {
+            "title": "完成",
+            "subtitle": "您的订单已成功创建"
+          },
+          "payment": {
+            "selectMethod": "选择支付方式",
+            "card": "信用卡/借记卡",
+            "cardDesc": "Visa, Mastercard, UnionPay",
+            "bank": "银行转账",
+            "bankDesc": "对公账户转账",
+            "alipay": "支付宝",
+            "alipayDesc": "扫码支付",
+            "wechat": "微信支付",
+            "wechatDesc": "扫码支付"
+          },
+          "success": {
+            "title": "订单创建成功！",
+            "subtitle": "感谢您的购买，我们的客服将在 1-2 个工作日内与您联系",
+            "nextSteps": "下一步",
+            "step1": "客服将与您确认订单信息",
+            "step2": "完成支付后激活会员",
+            "step3": "开始享受会员权益",
+            "goDashboard": "前往会员中心",
+            "goHome": "返回首页"
+          }
+        }
+      },
+      "consultation": {
+        "hero": {
+          "eyebrow": "Consultation & Assessment",
+          "title": "咨询与评估",
+          "intro": "如果您正在为自己或家人寻找在中国更稳妥、更舒适的健康驻留与医疗协调服务，可以通过咨询或评估入口，先梳理需求，再规划路径。"
+        },
+        "tabs": {
+          "consultation": "预约咨询",
+          "assessment": "需求评估"
+        },
+        "consultation": {
+          "title": "预约初步咨询",
+          "intro": "适合还在判断方向的客户，先把需求、时间与优先级梳理清楚。线上沟通，低门槛开始。",
+          "form": {
+            "name": "姓名",
+            "namePlaceholder": "请输入您的姓名",
+            "email": "邮箱",
+            "emailPlaceholder": "请输入您的邮箱",
+            "phone": "电话（可选）",
+            "phonePlaceholder": "请输入联系电话或 WhatsApp",
+            "direction": "咨询方向",
+            "directionPlaceholder": "请选择",
+            "directionOptions": {
+              "residency": "健康驻留",
+              "medical": "医疗协调",
+              "family": "家庭健康管理",
+              "tcm": "中医康养调理",
+              "other": "其他"
+            },
+            "description": "简要描述您的需求",
+            "descriptionPlaceholder": "请简要描述您或家人的健康需求、时间安排或关心的问题",
+            "submit": "提交咨询预约"
+          },
+          "info": {
+            "title": "咨询服务说明",
+            "serviceTime": "服务时间",
+            "serviceTimeValue": "周一至周五 9:00 - 18:00（北京时间）",
+            "responseTime": "响应时间",
+            "responseTimeValue": "通常 1-2 个工作日内回复",
+            "duration": "沟通时长",
+            "durationValue": "约 20-30 分钟的初步沟通",
+            "language": "语言支持",
+            "languageValue": "中文 / English"
+          },
+          "prep": {
+            "title": "咨询前准备",
+            "items": [
+              "您或家人的主要健康关注点",
+              "期望的服务时间范围",
+              "偏好的城市或地区",
+              "大致的预算范围（可选）"
+            ]
+          },
+          "features": [
+            {
+              "title": "低门槛开始",
+              "text": "无需提前准备大量资料，先沟通再规划"
+            },
+            {
+              "title": "灵活沟通方式",
+              "text": "线上通话、聊天或电话，选择您方便的方式"
+            }
+          ]
+        },
+        "assessment": {
+          "title": "提交需求评估",
+          "intro": "围绕健康状态、驻留计划与家庭情况做结构化评估，帮助后续方案更聚焦。输出书面建议或顾问解读。",
+          "form": {
+            "name": "姓名",
+            "namePlaceholder": "请输入您的姓名",
+            "email": "邮箱",
+            "emailPlaceholder": "请输入您的邮箱",
+            "phone": "电话",
+            "phonePlaceholder": "请输入联系电话或 WhatsApp",
+            "type": "评估类型",
+            "typePlaceholder": "请选择",
+            "typeOptions": {
+              "personal": "个人健康评估",
+              "family": "家庭整体评估",
+              "recovery": "术后恢复评估",
+              "senior": "银发康养评估"
+            },
+            "healthStatus": "当前健康状态描述",
+            "healthStatusPlaceholder": "请描述您或家人的当前健康状态、主要关注点、过往病史等",
+            "stayDuration": "计划驻留周期",
+            "stayDurationOptions": {
+              "short": "短住 1-2 周",
+              "mid": "中住 1-3 月",
+              "long": "长住 3 月以上"
+            },
+            "familyAccompanied": "是否家属陪同",
+            "familyAccompaniedOptions": {
+              "alone": "单独",
+              "withFamily": "家属陪同"
+            },
+            "priorities": "优先关注领域",
+            "prioritiesOptions": [
+              "居住环境",
+              "医疗衔接",
+              "康养调理",
+              "生活支持",
+              "成本预算"
+            ],
+            "outputFormat": "希望获得的评估输出",
+            "outputFormatOptions": {
+              "report": "书面建议报告",
+              "call": "顾问通话解读"
+            },
+            "submit": "提交需求评估"
+          },
+          "info": {
+            "title": "评估服务说明",
+            "duration": "评估周期",
+            "durationValue": "通常 3-5 个工作日完成评估",
+            "output": "输出形式",
+            "outputValue": "书面建议报告或顾问通话解读",
+            "nextStep": "后续衔接",
+            "nextStepValue": "评估后可直接进入方案规划阶段",
+            "language": "语言支持",
+            "languageValue": "中文 / English"
+          },
+          "coverage": {
+            "title": "评估内容覆盖",
+            "items": [
+              "健康状态与需求优先级分析",
+              "驻留周期与场景匹配建议",
+              "医疗衔接与康养调理方向",
+              "家庭支持与生活安排建议",
+              "成本预估与预算参考"
+            ]
+          },
+          "features": [
+            {
+              "title": "结构化评估",
+              "text": "系统梳理健康、驻留、家庭等多维度信息"
+            },
+            {
+              "title": "专业建议输出",
+              "text": "获得可执行的下一步方案建议"
+            }
+          ]
+        },
+        "success": {
+          "title": "感谢您的提交",
+          "message": "我们已收到您的信息，将在 1-2 个工作日内与您联系。",
+          "nextSteps": "下一步",
+          "nextStepsItems": [
+            "顾问将在 1-2 个工作日内联系您",
+            "沟通时会进一步确认您的需求",
+            "根据沟通结果，提供初步方向建议",
+            "如需更深入规划，可进入需求评估阶段"
+          ],
+          "newSubmission": "提交新的咨询"
+        },
+        "required": "（必填）",
+        "optional": "（可选）"
+      },
+      "common": {
+        "learnMore": "了解更多"
+      }
+    },
+    "en": {
+      "brand": {
+        "name": "VITARES - China Health Residency & Medical Coordination",
+        "shortName": "VITARES",
+        "tagline": "Your Partner for Health Services in China"
+      },
+      "nav": {
+        "home": "Home",
+        "residency": "Health Residency",
+        "services": "Plans & Pricing",
+        "membership": "Membership",
+        "benefits": "Benefits",
+        "pricing": "Pricing",
+        "network": "Consultation & Assessment",
+        "about": "About",
+        "contact": "Consultation",
+        "login": "Login",
+        "register": "Register"
+      },
+      "home": {
+        "eyebrow": "China-based health residency and medical coordination for global clients",
+        "title": "A calmer, more trusted health experience in China.",
+        "subtitle": "We support global clients and long-stay families with health residency planning, medical coordination, and ongoing living support in China — for treatment, recovery, and long-term wellbeing.",
+        "primaryCta": "Schedule a Consultation",
+        "secondaryCta": "Explore Health Residency",
+        "trustEyebrow": "Integrated Health Residency",
+        "trustTitle": "A trusted health residency network in China",
+        "trustText": "More than advice, we provide a structured support system around residency, medical coordination, and long-term living in China.",
+        "heroImageAlt": "Premium health residency environment",
+        "overlayLabel": "Featured",
+        "overlayTitle": "Residency, medical support, and long-term care - arranged as one calm, trusted experience.",
+        "overlayText": "From the first consultation, we focus on privacy, clarity, and your personal rhythm - so every step feels more settled and secure.",
+        "metrics": [
+          {
+            "value": "Bilingual",
+            "label": "Chinese and English communication with cross-cultural support"
+          },
+          {
+            "value": "Guided",
+            "label": "Continuous coordination from consultation to delivery"
+          },
+          {
+            "value": "Long-term",
+            "label": "Support across residency, recovery, medical, and family scenarios"
+          }
+        ],
+        "heroSlides": [
+          {
+            "image": "/images/home/hero-slide-residency.jpg",
+            "label": "Health Residency",
+            "title": "Choose a residency environment designed for recovery and peace of mind.",
+            "text": "A quieter, more comfortable way of living is often the first step toward feeling better."
+          },
+          {
+            "image": "/images/home/hero-slide-medical.jpg",
+            "label": "Medical Coordination",
+            "title": "Make screenings, second opinions, and care arrangements clearer and smoother.",
+            "text": "We help you understand the process, connect the right resources, and move forward with confidence."
+          },
+          {
+            "image": "/images/home/hero-slide-family.jpg",
+            "label": "Family Support",
+            "title": "Support not just one individual, but the peace of mind of the whole family.",
+            "text": "For senior long-stays, accompanying relatives, and extended living arrangements, we provide steadier, more personal support."
+          }
+        ],
+        "storyBlocks": [
+          {
+            "eyebrow": "Health Residency",
+            "title": "Health Residency",
+            "text": "Health residency is designed for clients seeking restorative stays, recovery support, or long-term health management in China. We arrange the right living environment, daily assistance, and wellness support - so each stage feels more comfortable, orderly, and reassuring.",
+            "image": "/src/assets/home/health-residency.jpg",
+            "points": [
+              "Short-stay, mid-term, and long-term residency plans",
+              "Suitable for wellness recovery, senior living, and family accompaniment",
+              "Focused on comfort, safety, stability, and continuity"
+            ]
+          },
+          {
+            "eyebrow": "Medical Coordination",
+            "title": "Medical Coordination",
+            "text": "For clients who require screening, second opinions, specialist care, or post-treatment recovery, we provide professional medical coordination. From communication and scheduling to follow-up and recovery planning, we help connect the right medical resources with greater clarity and care.",
+            "image": "/images/home/medical-consultation.jpg",
+            "reverse": true,
+            "points": [
+              "Executive screening and personalized health assessments",
+              "Second opinions and specialist referrals",
+              "Recovery-phase support and cross-institution coordination"
+            ]
+          }
+        ],
+        "capabilitiesEyebrow": "Core Capabilities",
+        "capabilitiesIntro": "From residency planning to medical coordination and ongoing living support, we provide an integrated structure that can actually be delivered on the ground.",
+        "pillarsTitle": "What We Actually Provide",
+        "pillars": [
+          {
+            "title": "Health Residency Planning",
+            "text": "Plan the right stay structure around your health goals, length of stay, and family situation."
+          },
+          {
+            "title": "Medical Coordination",
+            "text": "Support across screenings, specialist visits, treatment coordination, and bilingual communication."
+          },
+          {
+            "title": "Ongoing Living Support",
+            "text": "Support with accommodation, recovery-stage arrangements, family care needs, and day-to-day continuity during longer stays."
+          }
+        ],
+        "capabilitiesEditorial": [
+          {
+            "title": "Health Residency Planning",
+            "image": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1400&q=80",
+            "text": "This is not just about booking a place to stay. It starts with planning the right city, environment, length of stay, and support rhythm around treatment, recovery, and daily life in China.",
+            "points": [
+              "Match the right city, neighbourhood, and stay duration",
+              "Balance medical access, recovery environment, and family rhythm",
+              "Help clients understand how to begin before arrival"
+            ]
+          },
+          {
+            "title": "Medical Coordination",
+            "image": "https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=1400&q=80",
+            "text": "When hospitals, specialists, diagnostics, translation, and multiple institutions are involved, what matters most is having someone connect the process clearly and calmly.",
+            "points": [
+              "Support screenings, specialist visits, and treatment coordination",
+              "Assist with bilingual communication and key appointment points",
+              "Reduce uncertainty in local medical processes for international clients"
+            ]
+          },
+          {
+            "title": "Ongoing Living Support",
+            "image": "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1400&q=80",
+            "text": "A strong experience often depends on what happens outside the clinic: stable accommodation, a sensible recovery rhythm, and support that families can actually rely on.",
+            "points": [
+              "Connect accommodation, recovery-stage arrangements, and daily support",
+              "Consider family companionship, care coordination, and long-term stability",
+              "Turn a one-off arrangement into a more sustainable support structure"
+            ]
+          }
+        ],
+        "audiencesEyebrow": "Who This Is For",
+        "audiencesTitle": "Who This Is For",
+        "audiencesIntro": "If you are arranging treatment, recovery, or longer-term support in China, this model may be a better fit.",
+        "audiences": [
+          {
+            "title": "International clients arranging care in China",
+            "text": "For those who need a smoother way to connect hospitals, doctors, communication, and local logistics.",
+            "image": "https://images.unsplash.com/photo-1584515933487-779824d29309?auto=format&fit=crop&w=1200&q=80"
+          },
+          {
+            "title": "Clients needing post-treatment recovery support",
+            "text": "For those who want medical follow-through, accommodation, and recovery pacing to work together.",
+            "image": "https://images.unsplash.com/photo-1515377905703-c4788e51af15?auto=format&fit=crop&w=1200&q=80"
+          },
+          {
+            "title": "Families planning long-stay support for parents or relatives",
+            "text": "For those balancing medical access, daily care, stability, and companionship over time.",
+            "image": "https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=1200&q=80"
+          },
+          {
+            "title": "Clients who value privacy, efficiency, and quality",
+            "text": "For those who want fewer uncertainties and a more composed way to manage healthcare arrangements in China.",
+            "image": "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=1200&q=80"
+          },
+          {
+            "title": "Clients seeking better timing, efficiency, and overall value",
+            "text": "For those who prefer not to face long waits at home, or who want a better balance between medical efficiency, access, and total cost.",
+            "image": "https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=1200&q=80"
+          }
+        ],
+        "programsEyebrow": "Why Health Residency",
+        "programsTitle": "Why not just a single appointment, but health residency",
+        "programsIntro": "For many international clients, healthcare in China is not just about one appointment or one treatment. The real experience depends on preparation, living arrangements, recovery rhythm, family support, and continuity over time. That is what we mean by health residency: a more complete and structured way to receive support in China.",
+        "programsLink": "See how Health Residency works",
+        "programImageAlt": "Health residency and medical coordination support",
+        "methodEyebrow": "Service Journey",
+        "methodTitle": "How your service begins",
+        "methodIntro": "From the first conversation to a structured plan, we keep the process clear, steady, and personally guided.",
+        "methodSteps": [
+          "Initial consultation and needs review",
+          "Confirm whether health residency or medical coordination is the right fit",
+          "Match the right direction, location, and support rhythm",
+          "Create a phased service plan",
+          "Delivery, follow-up, and long-term support"
+        ],
+        "testimonialsEyebrow": "Why Clients Choose Us",
+        "testimonialsTitle": "Why clients choose VITARES",
+        "testimonials": [
+          "We help international clients better understand and connect with China’s local health service system.",
+          "We cover treatment, recovery, and living arrangements together — not just one isolated medical step.",
+          "We are better suited to multi-stage cases, family involvement, and longer recovery management.",
+          "We place greater value on privacy, pace, and quality of experience at every step."
+        ],
+        "finalEyebrow": "Begin with Confidence",
+        "finalTitle": "Let every health arrangement in China begin with greater confidence.",
+        "finalText": "If you are seeking a more trusted, comfortable, and well-coordinated health residency or medical support experience in China for yourself or your family, we welcome your inquiry."
+      },
+      "auth": {
+        "entry": "Login / Register",
+        "kicker": "Account Access",
+        "close": "Close",
+        "tabLogin": "Login",
+        "tabRegister": "Register",
+        "tabReset": "Forgot password",
+        "loginTitle": "Sign in to your account",
+        "loginDesc": "After sign-in, users can directly reuse saved profile information, plan history, and follow-up records.",
+        "registerTitle": "Create your account",
+        "registerDesc": "Registration and sign-in are unified under one entry so first-time visitors can move into intake and follow-up more smoothly.",
+        "registerStep1Title": "Verify Email",
+        "registerStep1Desc": "First verify your email address, then set your password.",
+        "registerStep2Title": "Personal Info",
+        "registerStep2Desc": "Fill in your basic information to complete registration.",
+        "resetTitle": "Reset password",
+        "resetDesc": "Reset through email, then return to the plan flow without losing momentum.",
+        "captchaLabel": "Captcha",
+        "captchaPlaceholder": "Enter characters",
+        "captchaRefresh": "Click to refresh",
+        "captchaLoading": "Loading...",
+        "slideVerifyTitle": "Slide to Verify",
+        "slideInstruction": "Slide right to complete verification",
+        "verifySuccess": "Verified",
+        "step1Done": "Email verified",
+        "step2Current": "Fill info",
+        "emailVerified": "Email verified successfully",
+        "verificationCodeRequired": "Please enter verification code",
+        "google": "Continue with Google",
+        "wechat": "Continue with WeChat",
+        "alipay": "Continue with Alipay",
+        "email": "Email login",
+        "name": "Full name",
+        "phone": "Phone / WhatsApp",
+        "password": "Password",
+        "namePlaceholder": "Enter your name",
+        "phonePlaceholder": "Enter your phone or WhatsApp",
+        "emailPlaceholder": "Enter your email address",
+        "passwordPlaceholder": "Enter your password",
+        "googleCta": "Continue instantly with Google",
+        "wechatCta": "Authorize with WeChat",
+        "alipayCta": "Authorize with Alipay",
+        "providerLoginDesc": "Best for returning users who want to sign in quickly and jump back into the plan flow.",
+        "providerRegisterDesc": "Best for first-time visitors. After authorization, the account can be created with the user’s basic profile foundation.",
+        "continueWithProvider": "Continue",
+        "createAccount": "Verify email to create account",
+        "loginButton": "Sign in now",
+        "confirmPassword": "Confirm password",
+        "confirmPasswordPlaceholder": "Enter your password again",
+        "verificationCode": "Email verification code",
+        "verificationCodePlaceholder": "Enter the 6-digit code",
+        "sendCode": "Send code",
+        "resendCode": "Resend code",
+        "verifyAndCreate": "Verify and create account",
+        "verifyAndContinue": "Verify and continue",
+        "completeRegister": "Complete registration",
+        "codeSent": "Verification code sent. Please check your inbox.",
+        "codeSentWithHint": "✅ Code sent! Please open your email and enter the verification code. (Can resend in 2 minutes)",
+        "codeSentWithDevCode": "✅ Code sent! Test code: {code} (Can resend in 2 minutes)",
+        "resendHint": "You can resend in {seconds}s",
+        "resendAvailable": "Resend code",
+        "invalidCode": "Incorrect code. Please try again.",
+        "codeExpired": "Code expired. Please request a new one.",
+        "tooManyAttempts": "Too many failed attempts. Please request a new code.",
+        "accountExists": "Account already exists. Please login instead.",
+        "accountNotFound": "Account not found. Please register first.",
+        "invalidPassword": "Incorrect password. Please try again.",
+        "loginRequired": "Please login first.",
+        "registerSuccess": "Registration successful. You are now signed in.",
+        "loginSuccess": "Signed in successfully.",
+        "registerError": "Registration failed. Please check your information.",
+        "loginError": "Login failed. Please check your email and password.",
+        "rememberMe": "Remember me",
+        "forgotPassword": "Forgot password?",
+        "orLoginWith": "Or sign in with",
+        "noAccount": "Don't have an account?",
+        "hasAccount": "Already have an account?",
+        "loading": "Processing...",
+        "code": "Verification code",
+        "resetEmailLabel": "Registered email",
+        "resetEmailPlaceholder": "Enter the email used for registration",
+        "resetAction": "Send reset link",
+        "logout": "Sign out",
+        "userMenu": {
+          "personalInfo": "Profile",
+          "orders": "Orders",
+          "security": "Security"
+        },
+        "errors": {
+          "emailRequired": "Please enter your email",
+          "emailInvalid": "Invalid email format",
+          "passwordRequired": "Please enter your password",
+          "passwordTooShort": "Password must be at least 6 characters",
+          "passwordMismatch": "Passwords do not match",
+          "nameRequired": "Please enter your name",
+          "verificationCodeRequired": "Please enter verification code"
+        },
+        "footerNote": "This version uses email as the primary path: sign in with email + password, verify email during registration, and reset passwords by email link."
+      },
+      "profile": {
+        "title": "My Account",
+        "subtitle": "Manage your profile, security settings, and orders",
+        "nav": {
+          "profile": "Profile",
+          "security": "Security",
+          "orders": "Orders",
+          "settings": "Settings"
+        },
+        "profile": {
+          "title": "Personal Information",
+          "desc": "Update your personal information and contact details",
+          "email": "Email Address",
+          "emailPlaceholder": "Enter your email",
+          "emailHint": "Email address cannot be changed",
+          "name": "Full Name",
+          "namePlaceholder": "Enter your name",
+          "phone": "Phone Number",
+          "phonePlaceholder": "Enter your phone number",
+          "language": "Preferred Language",
+          "save": "Save Changes",
+          "saving": "Saving..."
+        },
+        "security": {
+          "title": "Account Security",
+          "desc": "Update your password and security settings",
+          "currentPassword": "Current Password",
+          "currentPasswordPlaceholder": "Enter current password",
+          "newPassword": "New Password",
+          "newPasswordPlaceholder": "Enter new password",
+          "confirmPassword": "Confirm Password",
+          "confirmPasswordPlaceholder": "Confirm new password",
+          "save": "Save Changes",
+          "saving": "Saving..."
+        },
+        "orders": {
+          "title": "Order Management",
+          "desc": "View and manage your order history",
+          "empty": "No orders yet",
+          "orderId": "Order ID",
+          "serviceName": "Service Name",
+          "status": "Status",
+          "date": "Order Date",
+          "amount": "Amount",
+          "pending": "Pending",
+          "paid": "Paid",
+          "completed": "Completed",
+          "cancelled": "Cancelled"
+        },
+        "settings": {
+          "title": "Account Settings",
+          "desc": "Manage your account preferences and notifications",
+          "notifications": "Notification Settings",
+          "emailNotifications": "Email Notifications",
+          "smsNotifications": "SMS Notifications",
+          "privacy": "Privacy Settings",
+          "twoFactor": "Two-Factor Authentication",
+          "deleteAccount": "Delete Account",
+          "deleteAccountDesc": "This action cannot be undone",
+          "save": "Save Changes"
+        }
+      },
+      "residency": {
+        "hero": {
+          "eyebrow": "Health Residency",
+          "title": "A more restorative way to live in China.",
+          "subtitle": "Health residency, medical coordination, and long-term support for global clients and families in China."
+        },
+        "definition": {
+          "eyebrow": "What is Health Residency",
+          "title": "A structured approach to restorative living.",
+          "text": "Health residency is designed for clients seeking restorative stays, recovery support, or long-term health management in China. We arrange the right living environment, daily assistance, and wellness support — so each stage feels more comfortable, orderly, and reassuring.",
+          "points": [
+            "Short-stay, mid-term, and long-term residency plans",
+            "Suitable for wellness recovery, senior living, and family accompaniment",
+            "Focused on comfort, safety, stability, and continuity"
+          ]
+        },
+        "audience": {
+          "eyebrow": "Who It's For",
+          "title": "Designed for specific life and health situations.",
+          "items": [
+            {
+              "title": "Sub-health Recovery",
+              "text": "For clients managing chronic fatigue, sleep imbalance, prolonged stress, or the need for structured restoration."
+            },
+            {
+              "title": "Post-treatment Recovery",
+              "text": "For clients transitioning from medical treatment into recovery, rehabilitation, and daily life rebuilding."
+            },
+            {
+              "title": "Senior Long-stay Wellness",
+              "text": "For families seeking safe, accompanied, and well-managed long-term living arrangements for senior members."
+            },
+            {
+              "title": "Family Accompaniment",
+              "text": "For high-net-worth families arranging coordinated health and living support across multiple family members."
+            }
+          ]
+        },
+        "formats": {
+          "eyebrow": "Stay Formats",
+          "title": "Flexible durations, structured support.",
+          "items": [
+            {
+              "duration": "2–4 weeks",
+              "text": "An introduction to health residency — understand the environment and experience the rhythm before committing longer."
+            },
+            {
+              "duration": "1–6 months",
+              "text": "Structured health management with coordinated appointments, wellness programs, and daily support tailored to your trajectory."
+            },
+            {
+              "duration": "6+ months",
+              "text": "Sustained health oversight, continuous care coordination, and a settled living environment for those making China a longer-term base."
+            }
+          ]
+        },
+        "network": {
+          "eyebrow": "Support Network",
+          "title": "A curated network of trusted resources.",
+          "text": "Health residency is sustained by a carefully selected network of institutions and professionals. We coordinate these resources — matching each client with the right support at the right time."
+        },
+        "resources": {
+          "medical": {
+            "label": "A",
+            "title": "Medical Service Resources",
+            "intro": "Access to coordinated medical care is central to health residency. We work with leading hospitals and specialist clinics to arrange screenings, consultations, and ongoing care — always with a focus on continuity and clarity.",
+            "paragraphs": [
+              "International-standard general hospitals in major cities provide the foundation for routine care and specialist referrals. For clients with specific conditions, we coordinate access to specialist centers in cardiology, oncology, and rehabilitation.",
+              "Executive health screening and preventive care programs are available for clients seeking regular oversight without active treatment needs."
+            ],
+            "visuals": {
+              "care": "Coordinated Care",
+              "records": "Medical Records",
+              "appointments": "Appointment Scheduling"
+            }
+          },
+          "tcm": {
+            "label": "B",
+            "title": "Wellness & Traditional Chinese Medicine",
+            "intro": "Complementary therapies that support recovery, balance, and sustained well-being — coordinated alongside conventional medical care.",
+            "items": [
+              {
+                "title": "Acupuncture & Moxibustion",
+                "text": "Traditional techniques for pain management and energy regulation, provided by licensed practitioners."
+              },
+              {
+                "title": "Herbal Medicine",
+                "text": "Personalized formulas prepared and monitored by qualified TCM physicians."
+              },
+              {
+                "title": "Tuina & Therapeutic Bodywork",
+                "text": "Manual therapy for recovery, relaxation, and circulatory support."
+              },
+              {
+                "title": "Qigong & Mindfulness",
+                "text": "Guided practices for breath, movement, and mental clarity."
+              }
+            ]
+          },
+          "living": {
+            "label": "C",
+            "title": "Premium Hotels & Residency Arrangements",
+            "intro": "Where you stay shapes how you recover. We work with selected hotels and serviced residences to provide comfortable, health-friendly living environments.",
+            "items": [
+              {
+                "title": "City-Center Serviced Residences",
+                "text": "Fully equipped apartments in central locations, with access to medical facilities, international dining, and daily conveniences."
+              },
+              {
+                "title": "Wellness-Integrated Hotels",
+                "text": "Properties with on-site wellness facilities — pools, spas, and dedicated health floors — for extended stays."
+              },
+              {
+                "title": "Quiet Retreat Settings",
+                "text": "Low-density environments outside city centers, designed for restorative stays with minimal disruption."
+              }
+            ]
+          },
+          "cultural": {
+            "label": "D",
+            "title": "Cultural Destinations & Restorative Settings",
+            "intro": "Recovery is not only medical. We curate access to cultural and natural environments that support mental and emotional well-being.",
+            "items": [
+              {
+                "title": "Historical & Cultural Sites",
+                "text": "Museums, heritage architecture, and culturally significant locations — with guided or self-directed visits arranged around your schedule."
+              },
+              {
+                "title": "Natural Retreats",
+                "text": "Mountains, lakes, and forest areas known for restorative environments, with accommodations from boutique lodges to wellness resorts."
+              },
+              {
+                "title": "Mindfulness & Meditation Centers",
+                "text": "Quiet spaces for reflection and practice — from single-day retreats to multi-week immersions."
+              }
+            ]
+          }
+        },
+        "cta": {
+          "eyebrow": "Begin Your Residency",
+          "title": "Start planning your health residency in China.",
+          "text": "We work with each client individually to design the right residency structure, location, and support level.",
+          "button": "Schedule a Consultation"
+        }
+      },
+      "membership": {
+        "eyebrow": "Membership Plans",
+        "title": "Choose the Right Plan for You",
+        "subtitle": "From entry-level experiences to premium services, our three membership tiers meet different needs. Basic is ideal for first-time users, Premium offers regular visits and medical coordination, while VIP delivers comprehensive coordination and dedicated concierge service.",
+        "features": {
+          "residency": "Exclusive Residency Accommodation",
+          "medical": "Professional Medical Coordination",
+          "insurance": "Specialized Medical Insurance"
+        },
+        "planName": {
+          "basic": "Basic Member",
+          "premium": "Premium Member",
+          "vip": "VIP Member"
+        },
+        "recommended": "Recommended",
+        "basic": {
+          "eyebrow": "Basic Membership",
+          "heroTitle": "Basic Member",
+          "heroSubtitle": "Entry-level experience, easily start your health residency journey",
+          "price": "$1,999",
+          "perYear": "/year",
+          "coreBenefits": "Core Benefits",
+          "coreBenefitsSubtitle": "Basic service package designed for you",
+          "features": {
+            "trips": {
+              "title": "1 Trip to China",
+              "desc": "Up to 15 days, 1 trip per year"
+            },
+            "stay": {
+              "title": "1 Bed Residency",
+              "desc": "15 days/year free accommodation, standard room"
+            },
+            "exam": {
+              "title": "1 Standard Check-up",
+              "desc": "Grade-A hospital basic package, comprehensive health check"
+            },
+            "insurance": {
+              "title": "$50,000 Medical Insurance",
+              "desc": "Basic medical insurance coverage"
+            }
+          },
+          "serviceList": "Detailed Service List",
+          "serviceListSubtitle": "All services included in Basic membership",
+          "services": {
+            "travel": {
+              "title": "Travel to China Services",
+              "item1": "1 trip to China, up to 15 days",
+              "item2": "Airport pickup service",
+              "item3": "Basic accommodation (standard room)",
+              "item4": "Chinese/English coordination service"
+            },
+            "residency": {
+              "title": "Residency Services",
+              "item1": "1 bed residency (15 days/year)",
+              "item2": "Standard room accommodation",
+              "item3": "Medical coordination service",
+              "item4": "Check-up report interpretation"
+            },
+            "medical": {
+              "title": "Medical Check-up Services",
+              "item1": "1 standard check-up package",
+              "item2": "Grade-A hospital check-up",
+              "item3": "Check-up report interpretation",
+              "item4": "$50,000 medical insurance"
+            },
+            "familySharing": {
+              "title": "Family Sharing",
+              "item1": "Self only",
+              "item2": "No family sharing feature"
+            },
+            "excluded": {
+              "title": "Services Not Included",
+              "item1": "❌ Family sharing",
+              "item2": "❌ TCM therapy",
+              "item3": "❌ Second opinion",
+              "item4": "❌ Green channel",
+              "item5": "❌ Escort service",
+              "item6": "❌ Dedicated health advisor",
+              "item7": "❌ Dedicated support",
+              "item8": "❌ Surgery arrangement"
+            }
+          },
+          "cta": {
+            "title": "Join Basic Membership Now",
+            "subtitle": "Start your health residency journey, experience professional services in China",
+            "button": "Join Now"
+          }
+        },
+        "premium": {
+          "eyebrow": "Premium Membership",
+          "heroTitle": "Premium Member",
+          "heroSubtitle": "Regular visits to China, enjoy comprehensive medical coordination",
+          "price": "$9,999",
+          "perYear": "/year",
+          "coreBenefits": "Core Benefits",
+          "coreBenefitsSubtitle": "Comprehensive service package designed for you",
+          "features": {
+            "trips": {
+              "title": "2 Trips to China",
+              "desc": "Up to 15 days each, 2 trips per year"
+            },
+            "stay": {
+              "title": "1 Bed Residency",
+              "desc": "30 days/year free accommodation, standard room"
+            },
+            "exam": {
+              "title": "1 Comprehensive Check-up",
+              "desc": "Grade-A hospital advanced package, comprehensive exam"
+            },
+            "tcm": {
+              "title": "1 TCM Therapy",
+              "desc": "1 session/year TCM treatment"
+            },
+            "coordination": {
+              "title": "Medical Pathway Coordination",
+              "desc": "Professional medical resource matching"
+            },
+            "secondOpinion": {
+              "title": "Second Opinion",
+              "desc": "1 session/year expert consultation"
+            },
+            "greenChannel": {
+              "title": "Medical Green Channel",
+              "desc": "5 days priority medical access"
+            },
+            "escort": {
+              "title": "Basic Escort Service",
+              "desc": "3 days/year professional escort"
+            },
+            "insurance": {
+              "title": "$100K Medical Insurance",
+              "desc": "VITARES specialized medical insurance"
+            },
+            "healthAdvisor": {
+              "title": "Dedicated Health Advisor",
+              "desc": "1-on-1 consultation, personalized plan"
+            }
+          },
+          "cta": {
+            "title": "Join Premium Membership Now",
+            "subtitle": "Enjoy comprehensive medical coordination, regular health check-ups in China",
+            "button": "Join Now"
+          }
+        },
+        "vip": {
+          "eyebrow": "VIP Membership",
+          "heroTitle": "VIP Member",
+          "heroSubtitle": "Premium service, comprehensive medical coordination, dedicated butler",
+          "price": "$29,999",
+          "perYear": "/year",
+          "coreBenefits": "Core Benefits",
+          "benefitsSubtitle": "Premium services carefully designed for you",
+          "features": {
+            "unlimitedTrips": {
+              "title": "4 Trips to China",
+              "desc": "Up to 15 days each, 4 trips per year"
+            },
+            "suiteStay": {
+              "title": "Suite Residency",
+              "desc": "60 days/year, suite accommodation"
+            },
+            "unlimitedExams": {
+              "title": "2 Comprehensive Check-ups",
+              "desc": "Deep check-ups, 2 per year"
+            },
+            "tcmTherapy": {
+              "title": "2 TCM Therapies",
+              "desc": "2 sessions/year TCM treatment"
+            },
+            "familySharing": {
+              "title": "5 Family Members Sharing",
+              "desc": "Member + 4 family members"
+            },
+            "medicalCoordination": {
+              "title": "Medical Pathway Coordination",
+              "desc": "Unlimited professional medical coordination"
+            },
+            "secondOpinion": {
+              "title": "Second Opinion",
+              "desc": "Unlimited expert consultation advice"
+            },
+            "surgeryArrangement": {
+              "title": "Surgery Arrangement",
+              "desc": "Unlimited surgery resource coordination"
+            },
+            "greenChannel": {
+              "title": "Medical Green Channel",
+              "desc": "Unlimited priority medical access"
+            },
+            "escortService": {
+              "title": "Full Escort Service",
+              "desc": "Full professional escort service"
+            },
+            "topResources": {
+              "title": "Top-tier Medical Resources",
+              "desc": "Top specialists from Grade-A hospitals"
+            },
+            "multiConsultation": {
+              "title": "Multi-disciplinary Consultation",
+              "desc": "Cross-department expert consultation"
+            },
+            "recoveryTracking": {
+              "title": "Post-surgery Recovery Tracking",
+              "desc": "Full recovery follow-up"
+            },
+            "insurance": {
+              "title": "$500K Medical Insurance",
+              "desc": "VITARES specialized, international support"
+            },
+            "healthAdvisor": {
+              "title": "Dedicated Health Advisor",
+              "desc": "1-on-1 consultation, personalized plan"
+            },
+            "support": {
+              "title": "Dedicated Support",
+              "desc": "7x24 dedicated service, fast response"
+            },
+            "privateAdvisor": {
+              "title": "Private Advisor",
+              "desc": "Full accompaniment, highest privacy"
+            },
+            "butlerService": {
+              "title": "Butler Service",
+              "desc": "24/7 dedicated butler, handles everything"
+            }
+          },
+          "cta": {
+            "title": "Join VIP Membership Now",
+            "subtitle": "Enjoy comprehensive medical coordination with dedicated butler service",
+            "button": "Join Now"
+          }
+        },
+        "planBasic": {
+          "name": "Basic Member",
+          "trips": "2 trips to China",
+          "stay": "1 bed residency (14 days/year)",
+          "exam": "1 standard check-up",
+          "family": "1 family member sharing",
+          "noInsurance": "No medical insurance"
+        },
+        "planPremium": {
+          "name": "Premium Member",
+          "trips": "5 trips to China",
+          "stay": "2 beds residency (50 days/year)",
+          "exam": "1 comprehensive check-up",
+          "therapy": "1 TCM therapy/year",
+          "family": "3 family members sharing",
+          "coordination": "Medical pathway coordination",
+          "secondOpinion": "Second opinion (2/year)",
+          "greenChannel": "Medical green channel",
+          "escort": "Basic escort (5 days/year)",
+          "insurance": "$100K medical insurance",
+          "healthAdvisor": "Dedicated health advisor",
+          "support": "Dedicated support"
+        },
+        "planVIP": {
+          "name": "VIP Member",
+          "trips": "Unlimited trips to China",
+          "stay": "Suite/Villa residency (unlimited)",
+          "exam": "Unlimited check-ups",
+          "therapy": "2 TCM therapies/year",
+          "family": "5 family members sharing",
+          "coordination": "Medical pathway coordination (unlimited)",
+          "secondOpinion": "Second opinion (unlimited)",
+          "surgery": "Surgery arrangement (unlimited)",
+          "greenChannel": "Medical green channel (unlimited)",
+          "escort": "Full escort service (unlimited)",
+          "resource": "Top-tier medical resources",
+          "consultation": "Multi-disciplinary consultation",
+          "recovery": "Post-surgery recovery tracking",
+          "insurance": "$500K medical insurance",
+          "healthAdvisor": "Dedicated health advisor",
+          "support": "Dedicated support",
+          "privateAdvisor": "Private advisor",
+          "butler": "Butler service"
+        },
+        "viewDetails": "View Benefit Details",
+        "joinNow": "Join Now",
+        "comparison": {
+          "title": "Membership Benefits Comparison",
+          "annualFee": "Annual Fee",
+          "trips": "Trips to China",
+          "stay": "Residency Service",
+          "therapy": "TCM Therapy",
+          "medicalCoordination": "Medical Pathway Coordination",
+          "secondOpinion": "Second Opinion",
+          "surgery": "Surgery Arrangement",
+          "greenChannel": "Medical Green Channel",
+          "escort": "Escort Service",
+          "exam": "Check-up Service",
+          "family": "Family Sharing",
+          "insurance": "Medical Insurance",
+          "healthAdvisor": "Health Advisor",
+          "support": "Dedicated Support",
+          "privateAdvisor": "Private Advisor",
+          "butler": "Butler Service"
+        },
+        "insurance": {
+          "title": "Medical Insurance Overview",
+          "subtitle": "VITARES specialized medical insurance provides comprehensive coverage",
+          "comparison": "Member Medical Insurance Comparison",
+          "noInsurance": "No medical insurance included",
+          "premiumAmount": "$100K medical insurance",
+          "vipAmount": "$500K medical insurance",
+          "importantTitle": "Important: ",
+          "importantText": "This is VITARES specialized medical insurance. Claims only apply at designated hospitals.",
+          "viewDetails": "View details →",
+          "noLimit": "No insurance limit",
+          "hospitals": "Designated Hospital List",
+          "hospitalsNote": "Medical insurance claims only apply at designated hospitals",
+          "coverage": "Coverage Range",
+          "coverageSubtitle": "Medical expenses covered by this insurance",
+          "inpatient": "Hospitalization expenses",
+          "surgery": "Surgery expenses",
+          "medication": "Medication expenses",
+          "exams": "Examination expenses",
+          "emergency": "Emergency expenses",
+          "outpatient": "Outpatient expenses",
+          "process": "Claims Process",
+          "processSubtitle": "Simple and fast claims process",
+          "step1": "Treatment",
+          "step1Desc": "Visit designated hospital and keep all medical receipts and records",
+          "step2": "Submit Application",
+          "step2Desc": "Submit claims application in member center, upload medical receipts and materials",
+          "step3": "Review",
+          "step3Desc": "VITARES team reviews materials and confirms eligibility",
+          "step4": "Payment",
+          "step4Desc": "Payment to designated account within 1-5 business days after approval",
+          "notice": "Important Notes",
+          "notice1": "Must visit designated hospitals for insurance claims",
+          "notice2": "Must register with member identity during visit",
+          "notice3": "Keep all medical receipts and records for at least 1 year",
+          "notice4": "Claims must be submitted within 30 days after treatment",
+          "notice5": "Insurance limit is annual cumulative maximum, excess costs are self-paid",
+          "notice6": "Insurance only covers medical expenses, not accommodation or transportation",
+          "header": "Medical Insurance",
+          "vitaresInsurance": "VITARES specialized medical insurance",
+          "cities": {
+            "beijing": "Beijing",
+            "shanghai": "Shanghai",
+            "guangzhou": "Guangzhou",
+            "shenzhen": "Shenzhen",
+            "hangzhou": "Hangzhou",
+            "sanya": "Sanya"
+          },
+          "hospitalList": {
+            "beijing": {
+              "hospital1": "Peking Union Medical College Hospital",
+              "hospital2": "PLA General Hospital (301)",
+              "hospital3": "China-Japan Friendship Hospital"
+            },
+            "shanghai": {
+              "hospital1": "Shanghai Ruijin Hospital",
+              "hospital2": "Shanghai Huashan Hospital",
+              "hospital3": "Shanghai Zhongshan Hospital"
+            },
+            "guangzhou": {
+              "hospital1": "First Affiliated Hospital of Sun Yat-sen University",
+              "hospital2": "Guangdong Provincial People's Hospital"
+            },
+            "shenzhen": {
+              "hospital1": "Shenzhen People's Hospital",
+              "hospital2": "Peking University Shenzhen Hospital"
+            },
+            "hangzhou": {
+              "hospital1": "First Affiliated Hospital of Zhejiang University"
+            },
+            "sanya": {
+              "hospital1": "PLA General Hospital Hainan Branch"
+            }
+          },
+          "coverageDesc": {
+            "inpatient": "Hospital bed, nursing, and treatment fees at designated hospitals",
+            "surgery": "Surgery, anesthesia, and surgical material fees at designated hospitals",
+            "medication": "Prescription medication fees at designated hospitals",
+            "exams": "Medical examination fees at designated hospitals",
+            "emergency": "Emergency fees at designated hospitals",
+            "outpatient": "Outpatient registration and consultation fees at designated hospitals"
+          },
+          "cta": {
+            "title": "Learn More About Membership Benefits",
+            "subtitle": "Choose the right plan and enjoy comprehensive medical coverage",
+            "button": "View Membership Plans"
+          }
+        },
+        "faq": {
+          "title": "FAQ",
+          "subtitle": "Common questions about membership plans",
+          "categories": {
+            "all": "All",
+            "eligibility": "Eligibility",
+            "benefits": "Benefits",
+            "medical": "Medical Insurance",
+            "payment": "Payment",
+            "other": "Other"
+          },
+          "questions": {
+            "transferable": "Can membership be transferred?",
+            "transferableAnswer": "Membership is non-transferable, but you can add family members to the sharing list who can enjoy corresponding benefits.",
+            "validity": "How long is membership valid?",
+            "validityAnswer": "Membership is valid for 1 year from activation date. Renewal available 30 days before expiry, extending validity by 1 year.",
+            "upgrade": "Can I upgrade membership level mid-term?",
+            "upgradeAnswer": "Yes, you can upgrade anytime by paying the difference. New benefits apply immediately.",
+            "unusedTrips": "What happens to unused trips after expiry?",
+            "unusedTripsAnswer": "Unused trips cannot be carried over to next year. Plan your visits to fully utilize benefits.",
+            "familyUse": "How do family members use benefits?",
+            "familyUseAnswer": "Add family member info in member center. They can use corresponding trips, check-ups, and insurance benefits.",
+            "tripCalculation": "How are trips counted?",
+            "tripCalculationAnswer": "Trips are counted by actual departure and return dates, each within specified days. Unused trips do not carry over.",
+            "stayFlexibility": "Can residency days be used separately?",
+            "stayFlexibilityAnswer": "Yes, residency days can be flexibly arranged but must be used within validity period. Advance booking recommended.",
+            "examChoice": "Can I choose the hospital for check-ups?",
+            "examChoiceAnswer": "Yes, members can choose designated hospitals. Advance booking recommended for suitable timing.",
+            "claimProcess": "How does insurance claims work?",
+            "claimProcessAnswer": "Visit designated hospital, keep all receipts, submit claim application in member center, upload materials, receive payment within 1-5 business days after approval.",
+            "coverage": "What does insurance cover?",
+            "coverageAnswer": "Insurance covers hospitalization, surgery, medication, examination, emergency, and outpatient expenses. Does not include accommodation or transportation.",
+            "designatedHospitals": "Must I visit designated hospitals?",
+            "designatedHospitalsAnswer": "Yes, claims only apply at designated hospitals. See hospital list in insurance overview.",
+            "cumulative": "Is the limit cumulative?",
+            "cumulativeAnswer": "Yes, annual cumulative maximum. Excess costs are self-paid. Limit resets January 1st each year.",
+            "paymentMethods": "What payment methods are accepted?",
+            "paymentMethodsAnswer": "Credit card, debit card, bank transfer, and WeChat Pay are supported.",
+            "installment": "Can I pay in installments?",
+            "installmentAnswer": "Yes, installment options available during membership signup.",
+            "refund": "Can I get a refund?",
+            "refundAnswer": "Full refund within 30 days if no benefits used. No refund after 30 days or if benefits used.",
+            "contact": "How to contact support?",
+            "contactAnswer": "Contact via member center online chat, phone, or email. Support available 24/7.",
+            "trial": "Can I try first?",
+            "trialAnswer": "Basic membership is experience-focused for first-time users. Upgrade to Premium or VIP for more benefits.",
+            "promotions": "Are there promotions?",
+            "promotionsAnswer": "We occasionally offer member promotions. Watch for announcements on website and member center.",
+            "security": "Is member data secure?",
+            "securityAnswer": "We use bank-level encryption to protect member data, strictly comply with data protection regulations."
+          }
+        },
+        "cta": {
+          "title": "还有其他问题？",
+          "subtitle": "联系我们的客服团队，获取更多帮助",
+          "button": "查看会员计划"
+        },
+        "join": {
+          "eyebrow": "Join Membership",
+          "title": "Join Membership",
+          "subtitle": "Choose your plan and start your health residency journey",
+          "selectPlan": "Select Membership Plan",
+          "planNote": "Choose the level that best fits your needs",
+          "features": {
+            "basic": [
+              "2 trips to China",
+              "1 bed residency (14 days/year)",
+              "1 standard check-up",
+              "1 family member",
+              "No medical insurance"
+            ],
+            "premium": [
+              "5 trips to China",
+              "2 beds residency (50 days/year)",
+              "1 comprehensive check-up",
+              "1 TCM therapy/year",
+              "3 family members",
+              "Medical pathway coordination",
+              "Second opinion (2/year)",
+              "Medical green channel",
+              "Basic escort (5 days/year)",
+              "$100K medical insurance"
+            ],
+            "vip": [
+              "Unlimited trips",
+              "Suite/Villa residency (unlimited)",
+              "Unlimited check-ups",
+              "2 TCM therapies/year",
+              "5 family members",
+              "Medical coordination (unlimited)",
+              "Second opinion (unlimited)",
+              "Surgery arrangement (unlimited)",
+              "Green channel (unlimited)",
+              "Full escort (unlimited)",
+              "Top medical resources",
+              "Multi-disciplinary consultation",
+              "Recovery tracking",
+              "$500K medical insurance",
+              "Butler service"
+            ]
+          },
+          "fillInfo": "Fill Member Information",
+          "infoNote": "Provide your personal info to create member account",
+          "firstName": "First Name",
+          "lastName": "Last Name",
+          "email": "Email",
+          "phone": "Phone",
+          "nationality": "Nationality",
+          "selectNationality": "Please select nationality",
+          "nationalityOptions": {
+            "US": "United States",
+            "UK": "United Kingdom",
+            "CA": "Canada",
+            "AU": "Australia",
+            "SG": "Singapore",
+            "JP": "Japan",
+            "KR": "South Korea",
+            "DE": "Germany",
+            "FR": "France",
+            "OTHER": "Other"
+          },
+          "birthday": "Birthday",
+          "address": "Address",
+          "agreeTerms": "I have read and agree to",
+          "terms": "Membership Terms",
+          "privacy": "Privacy Policy",
+          "submit": "Submit Application",
+          "needHelp": "Need Help?",
+          "helpNote": "Contact our support team for assistance",
+          "viewFAQ": "View FAQ",
+          "perYear": "/year",
+          "continue": "Continue",
+          "back": "Back",
+          "name": "Name",
+          "plan": "Membership Plan",
+          "amount": "Amount",
+          "orderNumber": "Order Number",
+          "orderInfo": "Order Information",
+          "contactInfo": "Contact Information",
+          "orderSummary": "Order Summary",
+          "total": "Total",
+          "securePayment": "Secure encrypted payment, please fill in with confidence",
+          "creatingOrder": "Creating Order",
+          "pleaseWait": "Please wait...",
+          "payNow": "Pay Now",
+          "paymentMethod": "Payment Method",
+          "steps": {
+            "info": "Info",
+            "payment": "Payment",
+            "confirm": "Confirm",
+            "processing": "Processing",
+            "complete": "Done"
+          },
+          "step1": {
+            "title": "Basic Information",
+            "subtitle": "Provide your contact information for communication"
+          },
+          "step2": {
+            "title": "Select Payment Method",
+            "subtitle": "Multiple payment options, secure and convenient"
+          },
+          "step3": {
+            "title": "Confirm Order",
+            "subtitle": "Please review your information and order details"
+          },
+          "step4": {
+            "title": "Processing",
+            "subtitle": "We are creating your order"
+          },
+          "step5": {
+            "title": "Complete",
+            "subtitle": "Your order has been created successfully"
+          },
+          "payment": {
+            "selectMethod": "Select Payment Method",
+            "card": "Credit/Debit Card",
+            "cardDesc": "Visa, Mastercard, UnionPay",
+            "bank": "Bank Transfer",
+            "bankDesc": "Corporate account transfer",
+            "alipay": "Alipay",
+            "alipayDesc": "Scan to pay",
+            "wechat": "WeChat Pay",
+            "wechatDesc": "Scan to pay"
+          },
+          "success": {
+            "title": "Order Created!",
+            "subtitle": "Thank you for your purchase. Our support team will contact you within 1-2 business days",
+            "nextSteps": "Next Steps",
+            "step1": "Support will confirm your order",
+            "step2": "Complete payment to activate membership",
+            "step3": "Start enjoying member benefits",
+            "goDashboard": "Go to Member Center",
+            "goHome": "Go to Homepage"
+          }
+        }
+      },
+      "consultation": {
+        "hero": {
+          "eyebrow": "Consultation & Assessment",
+          "title": "Consultation & Assessment",
+          "intro": "If you are looking for a more stable and comfortable health residency and medical coordination experience in China for yourself or your family, start by clarifying your needs through consultation or assessment."
+        },
+        "tabs": {
+          "consultation": "Book Consultation",
+          "assessment": "Needs Assessment"
+        },
+        "consultation": {
+          "title": "Book Initial Consultation",
+          "intro": "Ideal for clients still exploring options — we help clarify your needs, timeline, and priorities first. Online communication, low barrier to start.",
+          "form": {
+            "name": "Name",
+            "namePlaceholder": "Enter your name",
+            "email": "Email",
+            "emailPlaceholder": "Enter your email",
+            "phone": "Phone (Optional)",
+            "phonePlaceholder": "Enter phone or WhatsApp",
+            "direction": "Consultation Direction",
+            "directionPlaceholder": "Please select",
+            "directionOptions": {
+              "residency": "Health Residency",
+              "medical": "Medical Coordination",
+              "family": "Family Health Management",
+              "tcm": "TCM Wellness",
+              "other": "Other"
+            },
+            "description": "Briefly describe your needs",
+            "descriptionPlaceholder": "Briefly describe your or your family's health needs, timeline, or concerns",
+            "submit": "Submit Consultation Request"
+          },
+          "info": {
+            "title": "Consultation Service Details",
+            "serviceTime": "Service Hours",
+            "serviceTimeValue": "Mon-Fri 9:00 - 18:00 (Beijing Time)",
+            "responseTime": "Response Time",
+            "responseTimeValue": "Usually within 1-2 business days",
+            "duration": "Duration",
+            "durationValue": "Approx. 20-30 min initial discussion",
+            "language": "Language Support",
+            "languageValue": "Chinese / English"
+          },
+          "prep": {
+            "title": "Before Consultation",
+            "items": [
+              "Main health concerns for you or your family",
+              "Expected service timeframe",
+              "Preferred city or region",
+              "Approximate budget range (optional)"
+            ]
+          },
+          "features": [
+            {
+              "title": "Easy Start",
+              "text": "No extensive preparation needed — talk first, plan later"
+            },
+            {
+              "title": "Flexible Communication",
+              "text": "Online call, chat, or phone — choose what works for you"
+            }
+          ]
+        },
+        "assessment": {
+          "title": "Submit Needs Assessment",
+          "intro": "A structured assessment around health status, residency plans, and family situation — helping subsequent plans stay focused. Outputs written recommendations or advisor interpretation.",
+          "form": {
+            "name": "Name",
+            "namePlaceholder": "Enter your name",
+            "email": "Email",
+            "emailPlaceholder": "Enter your email",
+            "phone": "Phone",
+            "phonePlaceholder": "Enter phone or WhatsApp",
+            "type": "Assessment Type",
+            "typePlaceholder": "Please select",
+            "typeOptions": {
+              "personal": "Personal Health Assessment",
+              "family": "Family Overall Assessment",
+              "recovery": "Post-Surgery Recovery Assessment",
+              "senior": "Senior Wellness Assessment"
+            },
+            "healthStatus": "Current Health Status",
+            "healthStatusPlaceholder": "Describe current health status, main concerns, medical history, etc.",
+            "stayDuration": "Planned Stay Duration",
+            "stayDurationOptions": {
+              "short": "Short Stay 1-2 Weeks",
+              "mid": "Mid Stay 1-3 Months",
+              "long": "Long Stay 3+ Months"
+            },
+            "familyAccompanied": "Family Accompanied",
+            "familyAccompaniedOptions": {
+              "alone": "Alone",
+              "withFamily": "With Family"
+            },
+            "priorities": "Priority Areas",
+            "prioritiesOptions": [
+              "Living Environment",
+              "Medical Coordination",
+              "Wellness Care",
+              "Daily Support",
+              "Budget"
+            ],
+            "outputFormat": "Preferred Assessment Output",
+            "outputFormatOptions": {
+              "report": "Written Recommendation Report",
+              "call": "Advisor Call Interpretation"
+            },
+            "submit": "Submit Needs Assessment"
+          },
+          "info": {
+            "title": "Assessment Service Details",
+            "duration": "Assessment Duration",
+            "durationValue": "Usually 3-5 business days",
+            "output": "Output Format",
+            "outputValue": "Written report or advisor call",
+            "nextStep": "Next Step",
+            "nextStepValue": "Proceed directly to plan planning after assessment",
+            "language": "Language Support",
+            "languageValue": "Chinese / English"
+          },
+          "coverage": {
+            "title": "Assessment Coverage",
+            "items": [
+              "Health status and needs priority analysis",
+              "Stay duration and scenario matching suggestions",
+              "Medical coordination and wellness direction",
+              "Family support and daily arrangement advice",
+              "Cost estimation and budget reference"
+            ]
+          },
+          "features": [
+            {
+              "title": "Structured Assessment",
+              "text": "Systematically review health, residency, and family dimensions"
+            },
+            {
+              "title": "Professional Output",
+              "text": "Receive actionable next-step recommendations"
+            }
+          ]
+        },
+        "success": {
+          "title": "Thank You for Your Submission",
+          "message": "We have received your information and will contact you within 1-2 business days.",
+          "nextSteps": "Next Steps",
+          "nextStepsItems": [
+            "An advisor will contact you within 1-2 business days",
+            "We will further confirm your needs during the discussion",
+            "Based on the conversation, we will provide initial direction suggestions",
+            "For deeper planning, you can proceed to the needs assessment stage"
+          ],
+          "newSubmission": "Submit New Consultation"
+        },
+        "required": "(Required)",
+        "optional": "(Optional)"
+      },
+      "common": {
+        "learnMore": "Learn More"
+      }
+    }
+  },
+  "lastUpdated": "2026-04-05T05:10:12.134Z"
+}

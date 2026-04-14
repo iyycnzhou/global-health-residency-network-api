@@ -154,8 +154,8 @@ enum ConsultationStatus {
 
 enum MembershipTier {
   BASIC
-  FAMILY
-  CUSTOM
+  PREMIUM
+  VIP
 }
 
 enum MembershipStatus {
@@ -166,4 +166,143 @@ enum MembershipStatus {
   EXPIRED
   CANCELLED
 }
+
+// ============================================
+// MEMBERSHIP BENEFITS SYSTEM (新增)
+// ============================================
+
+// 会员等级表 - 存储三级会员基本信息
+model MembershipTierInfo {
+  id          String   @id @default(uuid())
+  code        String   @unique // BASIC, PREMIUM, VIP
+  nameZh      String   // 基础会员, 中级会员, 高级会员
+  nameEn      String   // Basic Membership, Premium Membership, VIP Membership
+  price       Int      // 价格（美元）1999, 9999, 29999
+  priceUnit   String   @default("USD/year")
+  descriptionZh String? // 中文描述
+  descriptionEn String? // 英文描述
+  sortOrder   Int      @default(0) // 显示顺序
+  isActive    Boolean  @default(true)
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  benefits    MembershipBenefit[]
+
+  @@map("membership_tier_info")
+}
+
+// 权益分类表 - 健康筛查、康养住宿、来华服务等
+model BenefitCategory {
+  id          String   @id @default(uuid())
+  code        String   @unique // HEALTH_SCREENING, WELLNESS_STAY, TRAVEL, LANGUAGE, MEDICAL_COORD, SECOND_OPINION, FAMILY, FOLLOW_UP, EXCLUSIVE
+  nameZh      String
+  nameEn      String
+  icon        String?  // 图标名称
+  sortOrder   Int      @default(0)
+  isActive    Boolean  @default(true)
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  benefits    Benefit[]
+
+  @@map("benefit_categories")
+}
+
+// 权益项目表 - 具体权益内容
+model Benefit {
+  id              String   @id @default(uuid())
+  categoryId      String
+  code            String   @unique // FULL_BODY_CHECKUP, SPECIALIST_CHECKUP, WELLNESS_BED, AIRPORT_PICKUP, etc.
+  nameZh          String   // 全身体检, 专科检查, 康养床位, 机场接送
+  nameEn          String   // Full Body Checkup, Specialist Checkup, Wellness Bed, Airport Pickup
+  descriptionZh   String?  // 详细说明（中文）
+  descriptionEn   String?  // 详细说明（英文）
+  unitType        String?  // 数量单位：次/年, 天/年, 项/年, 人, 不限次
+  valueDefault    Int?     @default(0) // 默认数量值
+  isUnlimited     Boolean  @default(false) // 是否不限次数
+  hasDuration     Boolean  @default(false) // 是否有时间限制（如每次≤7天）
+  durationDays    Int?     // 时间限制天数
+  estimatedValueCny Int?   // 价值估算（人民币）
+  estimatedValueUsd Int?   // 价值估算（美元）
+  icon            String?
+  sortOrder       Int      @default(0)
+  isActive        Boolean  @default(true)
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+
+  category        BenefitCategory @relation(fields: [categoryId], references: [id])
+  tierBenefits    MembershipBenefit[]
+
+  @@index([categoryId])
+  @@map("benefits")
+}
+
+// 会员权益关联表 - 每个等级对应每个权益的具体配置
+model MembershipBenefit {
+  id              String   @id @default(uuid())
+  tierId          String   // 会员等级ID
+  benefitId       String   // 权益项目ID
+  isEnabled       Boolean  @default(true) // 是否包含此权益
+  quantity        Int      @default(0) // 数量（0表示不包含）
+  isUnlimited     Boolean  @default(false) // 是否不限次数
+  unitOverride    String?  // 单位覆盖（如“每次≤7天”）
+  notesZh         String?  // 备注（中文）
+  notesEn         String?  // 备注（英文）
+  sortOrder       Int      @default(0)
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+
+  tier            MembershipTierInfo @relation(fields: [tierId], references: [id])
+  benefit         Benefit @relation(fields: [benefitId], references: [id])
+
+  @@unique([tierId, benefitId]) // 每个等级+权益唯一
+  @@index([tierId])
+  @@index([benefitId])
+  @@map("membership_benefits")
+}
+
+// ============================================
+// SEED DATA EXAMPLE (初始数据示例)
+// ============================================
+// 
+// MembershipTierInfo (会员等级):
+// - BASIC: $1,999/年
+// - PREMIUM: $9,999/年
+// - VIP: $29,999/年
+// 
+// BenefitCategory (权益分类):
+// - HEALTH_SCREENING: 健康筛查
+// - WELLNESS_STAY: 康养住宿
+// - TRAVEL: 来华服务
+// - LANGUAGE: 语言服务
+// - MEDICAL_COORD: 医疗协调
+// - SECOND_OPINION: 第二诊疗意见
+// - FAMILY: 家庭共享
+// - FOLLOW_UP: 后续跟进
+// - EXCLUSIVE: 专属服务
+// 
+// Benefit (权益项目示例):
+// - FULL_BODY_CHECKUP: 全身体检 (HEALTH_SCREENING)
+// - SPECIALIST_CHECKUP: 专科检查 (HEALTH_SCREENING)
+// - WELLNESS_BED: 康养床位 (WELLNESS_STAY)
+// - AIRPORT_PICKUP: 机场接送 (TRAVEL)
+// - MEDICAL_TRANSLATION: 医疗翻译 (LANGUAGE)
+// - SECOND_OPINION_SERVICE: 第二诊疗意见 (SECOND_OPINION)
+// - FAMILY_SHARE: 家庭共享 (FAMILY)
+// - REMOTE_CONSULT: 远程咨询 (FOLLOW_UP)
+// - HEALTH_ADVISOR: 专属健康顾问 (EXCLUSIVE)
+// 
+// MembershipBenefit (权益配置):
+// - BASIC + FULL_BODY_CHECKUP: 1次/年
+// - BASIC + WELLNESS_BED: 15天/年
+// - BASIC + FAMILY_SHARE: isEnabled=false
+// - PREMIUM + FULL_BODY_CHECKUP: 2次/年
+// - PREMIUM + WELLNESS_BED: 30天/年
+// - PREMIUM + SECOND_OPINION_SERVICE: 1次/年
+// - PREMIUM + FAMILY_SHARE: isEnabled=false
+// - VIP + FULL_BODY_CHECKUP: isUnlimited=true
+// - VIP + WELLNESS_BED: 60天/年
+// - VIP + SECOND_OPINION_SERVICE: isUnlimited=true
+// - VIP + FAMILY_SHARE: 5人
+// ============================================
 */
